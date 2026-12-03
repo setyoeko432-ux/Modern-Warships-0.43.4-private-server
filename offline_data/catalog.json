@@ -1,0 +1,2214 @@
+[
+  {
+    "ItemId": "AdmiralGrigorovich",
+    "ItemClass": "Ship",
+    "CatalogVersion": "Development",
+    "DisplayName": "RF Admiral Grigorovich",
+    "CustomData": "{\"resourceName\": \"AdmiralGrigorovich\"}",
+    "VirtualCurrencyPrices": {
+      "SF": 1500000,
+      "HD": 1000
+    },
+    "Tags": []
+  },
+  {
+    "ItemId": "AdmiralKuznetzov",
+    "ItemClass": "Ship",
+    "CatalogVersion": "Development",
+    "DisplayName": "RF Admiral Kuznetsov",
+    "CustomData": "{\"resourceName\": \"AdmiralKuznetzov\"}",
+    "VirtualCurrencyPrices": {
+      "SF": 1500000,
+      "HD": 1000
+    },
+    "Tags": []
+  },
+  {
+    "ItemId": "AdmiralNahimov",
+    "ItemClass": "Ship",
+    "CatalogVersion": "Development",
+    "DisplayName": "RF Admiral Nakhimov",
+    "CustomData": "{\"resourceName\": \"AdmiralNahimov\"}",
+    "VirtualCurrencyPrices": {
+      "SF": 1500000,
+      "HD": 1000
+    },
+    "Tags": []
+  },
+  {
+    "ItemId": "AdmiralPanteleev",
+    "ItemClass": "Ship",
+    "CatalogVersion": "Development",
+    "DisplayName": "RF BPK Admiral Panteleyev",
+    "CustomData": "{\"resourceName\": \"AdmiralPanteleev\"}",
+    "VirtualCurrencyPrices": {
+      "SF": 1500000,
+      "HD": 1000
+    },
+    "Tags": []
+  },
+  {
+    "ItemId": "AdmiralUshakov",
+    "ItemClass": "Ship",
+    "CatalogVersion": "Development",
+    "DisplayName": "RF Admiral Ushakov",
+    "CustomData": "{\"resourceName\": \"AdmiralUshakov\"}",
+    "VirtualCurrencyPrices": {
+      "SF": 1500000,
+      "HD": 1000
+    },
+    "Tags": []
+  },
+  {
+    "ItemId": "ArleighBurke",
+    "ItemClass": "Ship",
+    "CatalogVersion": "Development",
+    "DisplayName": "USS Arleigh Burke (DDG-51)",
+    "CustomData": "{\"resourceName\": \"ArleighBurke\"}",
+    "VirtualCurrencyPrices": {
+      "SF": 1500000,
+      "HD": 1000
+    },
+    "Tags": []
+  },
+  {
+    "ItemId": "Ashigara",
+    "ItemClass": "Ship",
+    "CatalogVersion": "Development",
+    "DisplayName": "JS Ashigara (DDG-178)",
+    "CustomData": "{\"resourceName\": \"Ashigara\"}",
+    "VirtualCurrencyPrices": {
+      "SF": 1500000,
+      "HD": 1000
+    },
+    "Tags": []
+  },
+  {
+    "ItemId": "Barrakuda",
+    "ItemClass": "Ship",
+    "CatalogVersion": "Development",
+    "DisplayName": "RF Barrakuda (945)",
+    "CustomData": "{\"resourceName\": \"Barrakuda\"}",
+    "VirtualCurrencyPrices": {
+      "SF": 1500000,
+      "HD": 1000
+    },
+    "Tags": []
+  },
+  {
+    "ItemId": "CaioDuilio",
+    "ItemClass": "Ship",
+    "CatalogVersion": "Development",
+    "DisplayName": "IT Caio Duilio",
+    "CustomData": "{\"resourceName\": \"CaioDuilio\"}",
+    "VirtualCurrencyPrices": {
+      "SF": 1500000,
+      "HD": 1000
+    },
+    "Tags": []
+  },
+  {
+    "ItemId": "Cavour",
+    "ItemClass": "Ship",
+    "CatalogVersion": "Development",
+    "DisplayName": "IT Cavour",
+    "CustomData": "{\"resourceName\": \"Cavour\"}",
+    "VirtualCurrencyPrices": {
+      "SF": 1500000,
+      "HD": 1000
+    },
+    "Tags": []
+  },
+  {
+    "ItemId": "Chennai",
+    "ItemClass": "Ship",
+    "CatalogVersion": "Development",
+    "DisplayName": "INS Chennai (DG-65)",
+    "CustomData": "{\"resourceName\": \"Chennai\"}",
+    "VirtualCurrencyPrices": {
+      "SF": 1500000,
+      "HD": 1000
+    },
+    "Tags": []
+  },
+  {
+    "ItemId": "DmitryDonskoy",
+    "ItemClass": "Ship",
+    "CatalogVersion": "Development",
+    "DisplayName": "RF Dmitry Donskoy (TK-208)",
+    "CustomData": "{\"resourceName\": \"DmitryDonskoy\"}",
+    "VirtualCurrencyPrices": {
+      "SF": 1500000,
+      "HD": 1000
+    },
+    "Tags": []
+  },
+  {
+    "ItemId": "Duncan",
+    "ItemClass": "Ship",
+    "CatalogVersion": "Development",
+    "DisplayName": "HMS Duncan (D37)",
+    "CustomData": "{\"resourceName\": \"Duncan\"}",
+    "VirtualCurrencyPrices": {
+      "SF": 1500000,
+      "HD": 1000
+    },
+    "Tags": []
+  },
+  {
+    "ItemId": "FortWorth",
+    "ItemClass": "Ship",
+    "CatalogVersion": "Development",
+    "DisplayName": "USS Fort Worth (LCS-3)",
+    "CustomData": "{\"resourceName\": \"FortWorth\"}",
+    "VirtualCurrencyPrices": {
+      "SF": 1500000,
+      "HD": 1000
+    },
+    "Tags": []
+  },
+  {
+    "ItemId": "GeraldFord",
+    "ItemClass": "Ship",
+    "CatalogVersion": "Development",
+    "DisplayName": "USS Gerald R. Ford (CVN-78)",
+    "CustomData": "{\"resourceName\": \"GeraldFord\"}",
+    "VirtualCurrencyPrices": {
+      "SF": 1500000,
+      "HD": 1000
+    },
+    "Tags": []
+  },
+  {
+    "ItemId": "GradSviyajinsk",
+    "ItemClass": "Ship",
+    "CatalogVersion": "Development",
+    "DisplayName": "RF Grad Svyajinsk",
+    "CustomData": "{\"resourceName\": \"GradSviyajinsk\"}",
+    "VirtualCurrencyPrices": {
+      "SF": 1500000,
+      "HD": 1000
+    },
+    "Tags": []
+  },
+  {
+    "ItemId": "Gravely",
+    "ItemClass": "Ship",
+    "CatalogVersion": "Development",
+    "DisplayName": "USS Gravely (DDG-107)",
+    "CustomData": "{\"resourceName\": \"Gravely\"}",
+    "VirtualCurrencyPrices": {
+      "SF": 1500000,
+      "HD": 1000
+    },
+    "Tags": []
+  },
+  {
+    "ItemId": "Hurricane",
+    "ItemClass": "Ship",
+    "CatalogVersion": "Development",
+    "DisplayName": "USS Hurricane (PC-3)",
+    "CustomData": "{\"resourceName\": \"Hurricane\"}",
+    "VirtualCurrencyPrices": {
+      "SF": 1500000,
+      "HD": 1000
+    },
+    "Tags": []
+  },
+  {
+    "ItemId": "IndependenceLC2",
+    "ItemClass": "Ship",
+    "CatalogVersion": "Development",
+    "DisplayName": "USS Independence (LCS-2)",
+    "CustomData": "{\"resourceName\": \"IndependenceLC2\"}",
+    "VirtualCurrencyPrices": {
+      "SF": 1500000,
+      "HD": 1000
+    },
+    "Tags": []
+  },
+  {
+    "ItemId": "KDDX",
+    "ItemClass": "Ship",
+    "CatalogVersion": "Development",
+    "DisplayName": "ROK KDDX (KDX-IV)",
+    "CustomData": "{\"resourceName\": \"KDDX\"}",
+    "VirtualCurrencyPrices": {
+      "SF": 1500000,
+      "HD": 1000
+    },
+    "Tags": []
+  },
+  {
+    "ItemId": "Kurama",
+    "ItemClass": "Ship",
+    "CatalogVersion": "Development",
+    "DisplayName": "JS Kurama (DDH-144)",
+    "CustomData": "{\"resourceName\": \"Kurama\"}",
+    "VirtualCurrencyPrices": {
+      "SF": 1500000,
+      "HD": 1000
+    },
+    "Tags": []
+  },
+  {
+    "ItemId": "Kursk",
+    "ItemClass": "Ship",
+    "CatalogVersion": "Development",
+    "DisplayName": "RF Kursk (K-141)",
+    "CustomData": "{\"resourceName\": \"Kursk\"}",
+    "VirtualCurrencyPrices": {
+      "SF": 1500000,
+      "HD": 1000
+    },
+    "Tags": []
+  },
+  {
+    "ItemId": "Loon",
+    "ItemClass": "Ship",
+    "CatalogVersion": "Development",
+    "DisplayName": "RF Loon (Project-903)",
+    "CustomData": "{\"resourceName\": \"Loon\"}",
+    "VirtualCurrencyPrices": {
+      "SF": 1500000,
+      "HD": 1000
+    },
+    "Tags": []
+  },
+  {
+    "ItemId": "Nemesis",
+    "ItemClass": "Ship",
+    "CatalogVersion": "Development",
+    "DisplayName": "USS Nemesis (CV-01)",
+    "CustomData": "{\"resourceName\": \"Nemesis\"}",
+    "VirtualCurrencyPrices": {
+      "SF": 1500000,
+      "HD": 1000
+    },
+    "Tags": []
+  },
+  {
+    "ItemId": "Nimitz",
+    "ItemClass": "Ship",
+    "CatalogVersion": "Development",
+    "DisplayName": "USS Nimitz (CVN-68)",
+    "CustomData": "{\"resourceName\": \"Nimitz\"}",
+    "VirtualCurrencyPrices": {
+      "SF": 1500000,
+      "HD": 1000
+    },
+    "Tags": []
+  },
+  {
+    "ItemId": "PortRoyal",
+    "ItemClass": "Ship",
+    "CatalogVersion": "Development",
+    "DisplayName": "USS Port Royal (CG-73)",
+    "CustomData": "{\"resourceName\": \"PortRoyal\"}",
+    "VirtualCurrencyPrices": {
+      "SF": 1500000,
+      "HD": 1000
+    },
+    "Tags": []
+  },
+  {
+    "ItemId": "Project941Bis",
+    "ItemClass": "Ship",
+    "CatalogVersion": "Development",
+    "DisplayName": "RF ATAKRP 941-Bis",
+    "CustomData": "{\"resourceName\": \"Project941Bis\"}",
+    "VirtualCurrencyPrices": {
+      "SF": 1500000,
+      "HD": 1000
+    },
+    "Tags": []
+  },
+  {
+    "ItemId": "PyotrVelikiy",
+    "ItemClass": "Ship",
+    "CatalogVersion": "Development",
+    "DisplayName": "RF TARK Pyotr Velikiy",
+    "CustomData": "{\"resourceName\": \"PyotrVelikiy\"}",
+    "VirtualCurrencyPrices": {
+      "SF": 1500000,
+      "HD": 1000
+    },
+    "Tags": []
+  },
+  {
+    "ItemId": "QueenElizabeth",
+    "ItemClass": "Ship",
+    "CatalogVersion": "Development",
+    "DisplayName": "HMS Queen Elizabeth",
+    "CustomData": "{\"resourceName\": \"QueenElizabeth\"}",
+    "VirtualCurrencyPrices": {
+      "SF": 1500000,
+      "HD": 1000
+    },
+    "Tags": []
+  },
+  {
+    "ItemId": "Seawolf",
+    "ItemClass": "Ship",
+    "CatalogVersion": "Development",
+    "DisplayName": "USS Seawolf (SSN-21)",
+    "CustomData": "{\"resourceName\": \"Seawolf\"}",
+    "VirtualCurrencyPrices": {
+      "SF": 1500000,
+      "HD": 1000
+    },
+    "Tags": []
+  },
+  {
+    "ItemId": "Shandong",
+    "ItemClass": "Ship",
+    "CatalogVersion": "Development",
+    "DisplayName": "CN Type 001A Shandong",
+    "CustomData": "{\"resourceName\": \"Shandong\"}",
+    "VirtualCurrencyPrices": {
+      "SF": 1500000,
+      "HD": 1000
+    },
+    "Tags": []
+  },
+  {
+    "ItemId": "Sovetsk",
+    "ItemClass": "Ship",
+    "CatalogVersion": "Development",
+    "DisplayName": "RF Sovetsk Karakurt",
+    "CustomData": "{\"resourceName\": \"Sovetsk\"}",
+    "VirtualCurrencyPrices": {
+      "SF": 1500000,
+      "HD": 1000
+    },
+    "Tags": []
+  },
+  {
+    "ItemId": "Type052D",
+    "ItemClass": "Ship",
+    "CatalogVersion": "Development",
+    "DisplayName": "CN Type 052D Xiamen",
+    "CustomData": "{\"resourceName\": \"Type052D\"}",
+    "VirtualCurrencyPrices": {
+      "SF": 1500000,
+      "HD": 1000
+    },
+    "Tags": []
+  },
+  {
+    "ItemId": "Type053H2G",
+    "ItemClass": "Ship",
+    "CatalogVersion": "Development",
+    "DisplayName": "CN Type 053H2G Jiangwei",
+    "CustomData": "{\"resourceName\": \"Type053H2G\"}",
+    "VirtualCurrencyPrices": {
+      "SF": 1500000,
+      "HD": 1000
+    },
+    "Tags": []
+  },
+  {
+    "ItemId": "Type054",
+    "ItemClass": "Ship",
+    "CatalogVersion": "Development",
+    "DisplayName": "CN Type 054 Jiangkai",
+    "CustomData": "{\"resourceName\": \"Type054\"}",
+    "VirtualCurrencyPrices": {
+      "SF": 1500000,
+      "HD": 1000
+    },
+    "Tags": []
+  },
+  {
+    "ItemId": "Type055",
+    "ItemClass": "Ship",
+    "CatalogVersion": "Development",
+    "DisplayName": "CN Type 055 Renhai",
+    "CustomData": "{\"resourceName\": \"Type055\"}",
+    "VirtualCurrencyPrices": {
+      "SF": 1500000,
+      "HD": 1000
+    },
+    "Tags": []
+  },
+  {
+    "ItemId": "Type056",
+    "ItemClass": "Ship",
+    "CatalogVersion": "Development",
+    "DisplayName": "CN Type 056",
+    "CustomData": "{\"resourceName\": \"Type056\"}",
+    "VirtualCurrencyPrices": {
+      "SF": 1500000,
+      "HD": 1000
+    },
+    "Tags": []
+  },
+  {
+    "ItemId": "Type094",
+    "ItemClass": "Ship",
+    "CatalogVersion": "Development",
+    "DisplayName": "CN Type 094",
+    "CustomData": "{\"resourceName\": \"Type094\"}",
+    "VirtualCurrencyPrices": {
+      "SF": 1500000,
+      "HD": 1000
+    },
+    "Tags": []
+  },
+  {
+    "ItemId": "Type636",
+    "ItemClass": "Ship",
+    "CatalogVersion": "Development",
+    "DisplayName": "CN Type 636",
+    "CustomData": "{\"resourceName\": \"Type636\"}",
+    "VirtualCurrencyPrices": {
+      "SF": 1500000,
+      "HD": 1000
+    },
+    "Tags": []
+  },
+  {
+    "ItemId": "Ulyanovsk",
+    "ItemClass": "Ship",
+    "CatalogVersion": "Development",
+    "DisplayName": "RF ATAKR Ulyanovsk",
+    "CustomData": "{\"resourceName\": \"Ulyanovsk\"}",
+    "VirtualCurrencyPrices": {
+      "SF": 1500000,
+      "HD": 1000
+    },
+    "Tags": []
+  },
+  {
+    "ItemId": "Varyag",
+    "ItemClass": "Ship",
+    "CatalogVersion": "Development",
+    "DisplayName": "RF Varyag",
+    "CustomData": "{\"resourceName\": \"Varyag\"}",
+    "VirtualCurrencyPrices": {
+      "SF": 1500000,
+      "HD": 1000
+    },
+    "Tags": []
+  },
+  {
+    "ItemId": "VellaGulf",
+    "ItemClass": "Ship",
+    "CatalogVersion": "Development",
+    "DisplayName": "USS Vella Gulf (CG-72)",
+    "CustomData": "{\"resourceName\": \"VellaGulf\"}",
+    "VirtualCurrencyPrices": {
+      "SF": 1500000,
+      "HD": 1000
+    },
+    "Tags": []
+  },
+  {
+    "ItemId": "Yamato",
+    "ItemClass": "Ship",
+    "CatalogVersion": "Development",
+    "DisplayName": "IJN Yamato",
+    "CustomData": "{\"resourceName\": \"Yamato\"}",
+    "VirtualCurrencyPrices": {
+      "SF": 1500000,
+      "HD": 1000
+    },
+    "Tags": []
+  },
+  {
+    "ItemId": "YaroslavMudryi",
+    "ItemClass": "Ship",
+    "CatalogVersion": "Development",
+    "DisplayName": "RF Yaroslav Mudryi",
+    "CustomData": "{\"resourceName\": \"YaroslavMudryi\"}",
+    "VirtualCurrencyPrices": {
+      "SF": 1500000,
+      "HD": 1000
+    },
+    "Tags": []
+  },
+  {
+    "ItemId": "YuriyDolgorukiy",
+    "ItemClass": "Ship",
+    "CatalogVersion": "Development",
+    "DisplayName": "RF Yuriy Dolgorukiy (K-535)",
+    "CustomData": "{\"resourceName\": \"YuriyDolgorukiy\"}",
+    "VirtualCurrencyPrices": {
+      "SF": 1500000,
+      "HD": 1000
+    },
+    "Tags": []
+  },
+  {
+    "ItemId": "Zumwalt",
+    "ItemClass": "Ship",
+    "CatalogVersion": "Development",
+    "DisplayName": "USS Zumwalt (DDG-1000)",
+    "CustomData": "{\"resourceName\": \"Zumwalt\"}",
+    "VirtualCurrencyPrices": {
+      "SF": 1500000,
+      "HD": 1000
+    },
+    "Tags": []
+  },
+  {
+    "ItemId": "2A42",
+    "ItemClass": "Item",
+    "CatalogVersion": "Development",
+    "DisplayName": "2A42",
+    "CustomData": "{\"resourceName\": \"2A42\"}",
+    "VirtualCurrencyPrices": {
+      "SF": 500000,
+      "HD": 250
+    },
+    "Tags": []
+  },
+  {
+    "ItemId": "9K502",
+    "ItemClass": "Item",
+    "CatalogVersion": "Development",
+    "DisplayName": "9K502",
+    "CustomData": "{\"resourceName\": \"9K502\"}",
+    "VirtualCurrencyPrices": {
+      "SF": 500000,
+      "HD": 250
+    },
+    "Tags": []
+  },
+  {
+    "ItemId": "A190",
+    "ItemClass": "Item",
+    "CatalogVersion": "Development",
+    "DisplayName": "A190",
+    "CustomData": "{\"resourceName\": \"A190\"}",
+    "VirtualCurrencyPrices": {
+      "SF": 500000,
+      "HD": 250
+    },
+    "Tags": []
+  },
+  {
+    "ItemId": "AGM158",
+    "ItemClass": "Item",
+    "CatalogVersion": "Development",
+    "DisplayName": "AGM158",
+    "CustomData": "{\"resourceName\": \"AGM158\"}",
+    "VirtualCurrencyPrices": {
+      "SF": 500000,
+      "HD": 250
+    },
+    "Tags": []
+  },
+  {
+    "ItemId": "AGM88Harm",
+    "ItemClass": "Item",
+    "CatalogVersion": "Development",
+    "DisplayName": "AGM88Harm",
+    "CustomData": "{\"resourceName\": \"AGM88Harm\"}",
+    "VirtualCurrencyPrices": {
+      "SF": 500000,
+      "HD": 250
+    },
+    "Tags": []
+  },
+  {
+    "ItemId": "AH64",
+    "ItemClass": "Item",
+    "CatalogVersion": "Development",
+    "DisplayName": "AH64",
+    "CustomData": "{\"resourceName\": \"AH64\"}",
+    "VirtualCurrencyPrices": {
+      "SF": 500000,
+      "HD": 250
+    },
+    "Tags": []
+  },
+  {
+    "ItemId": "AIM4",
+    "ItemClass": "Item",
+    "CatalogVersion": "Development",
+    "DisplayName": "AIM4",
+    "CustomData": "{\"resourceName\": \"AIM4\"}",
+    "VirtualCurrencyPrices": {
+      "SF": 500000,
+      "HD": 250
+    },
+    "Tags": []
+  },
+  {
+    "ItemId": "AIM9",
+    "ItemClass": "Item",
+    "CatalogVersion": "Development",
+    "DisplayName": "AIM9",
+    "CustomData": "{\"resourceName\": \"AIM9\"}",
+    "VirtualCurrencyPrices": {
+      "SF": 500000,
+      "HD": 250
+    },
+    "Tags": []
+  },
+  {
+    "ItemId": "AK100",
+    "ItemClass": "Item",
+    "CatalogVersion": "Development",
+    "DisplayName": "AK100",
+    "CustomData": "{\"resourceName\": \"AK100\"}",
+    "VirtualCurrencyPrices": {
+      "SF": 500000,
+      "HD": 250
+    },
+    "Tags": []
+  },
+  {
+    "ItemId": "AK130",
+    "ItemClass": "Item",
+    "CatalogVersion": "Development",
+    "DisplayName": "AK130",
+    "CustomData": "{\"resourceName\": \"AK130\"}",
+    "VirtualCurrencyPrices": {
+      "SF": 500000,
+      "HD": 250
+    },
+    "Tags": []
+  },
+  {
+    "ItemId": "AK130Buckshot",
+    "ItemClass": "Item",
+    "CatalogVersion": "Development",
+    "DisplayName": "AK130Buckshot",
+    "CustomData": "{\"resourceName\": \"AK130Buckshot\"}",
+    "VirtualCurrencyPrices": {
+      "SF": 500000,
+      "HD": 250
+    },
+    "Tags": []
+  },
+  {
+    "ItemId": "AK176MA",
+    "ItemClass": "Item",
+    "CatalogVersion": "Development",
+    "DisplayName": "AK176MA",
+    "CustomData": "{\"resourceName\": \"AK176MA\"}",
+    "VirtualCurrencyPrices": {
+      "SF": 500000,
+      "HD": 250
+    },
+    "Tags": []
+  },
+  {
+    "ItemId": "AK630",
+    "ItemClass": "Item",
+    "CatalogVersion": "Development",
+    "DisplayName": "AK630",
+    "CustomData": "{\"resourceName\": \"AK630\"}",
+    "VirtualCurrencyPrices": {
+      "SF": 500000,
+      "HD": 250
+    },
+    "Tags": []
+  },
+  {
+    "ItemId": "AK6302",
+    "ItemClass": "Item",
+    "CatalogVersion": "Development",
+    "DisplayName": "AK6302",
+    "CustomData": "{\"resourceName\": \"AK6302\"}",
+    "VirtualCurrencyPrices": {
+      "SF": 500000,
+      "HD": 250
+    },
+    "Tags": []
+  },
+  {
+    "ItemId": "ANSEQ3",
+    "ItemClass": "Item",
+    "CatalogVersion": "Development",
+    "DisplayName": "ANSEQ3",
+    "CustomData": "{\"resourceName\": \"ANSEQ3\"}",
+    "VirtualCurrencyPrices": {
+      "SF": 500000,
+      "HD": 250
+    },
+    "Tags": []
+  },
+  {
+    "ItemId": "Aden",
+    "ItemClass": "Item",
+    "CatalogVersion": "Development",
+    "DisplayName": "Aden",
+    "CustomData": "{\"resourceName\": \"Aden\"}",
+    "VirtualCurrencyPrices": {
+      "SF": 500000,
+      "HD": 250
+    },
+    "Tags": []
+  },
+  {
+    "ItemId": "AircraftLAU3",
+    "ItemClass": "Item",
+    "CatalogVersion": "Development",
+    "DisplayName": "AircraftLAU3",
+    "CustomData": "{\"resourceName\": \"AircraftLAU3\"}",
+    "VirtualCurrencyPrices": {
+      "SF": 500000,
+      "HD": 250
+    },
+    "Tags": []
+  },
+  {
+    "ItemId": "AircraftMark50",
+    "ItemClass": "Item",
+    "CatalogVersion": "Development",
+    "DisplayName": "AircraftMark50",
+    "CustomData": "{\"resourceName\": \"AircraftMark50\"}",
+    "VirtualCurrencyPrices": {
+      "SF": 500000,
+      "HD": 250
+    },
+    "Tags": []
+  },
+  {
+    "ItemId": "AircraftX35",
+    "ItemClass": "Item",
+    "CatalogVersion": "Development",
+    "DisplayName": "AircraftX35",
+    "CustomData": "{\"resourceName\": \"AircraftX35\"}",
+    "VirtualCurrencyPrices": {
+      "SF": 500000,
+      "HD": 250
+    },
+    "Tags": []
+  },
+  {
+    "ItemId": "Zircon",
+    "ItemClass": "Item",
+    "CatalogVersion": "Development",
+    "DisplayName": "Zircon",
+    "CustomData": "{\"resourceName\": \"Zircon\"}",
+    "VirtualCurrencyPrices": {
+      "SF": 500000,
+      "HD": 250
+    },
+    "Tags": []
+  },
+  {
+    "ItemId": "BlackHawk",
+    "ItemClass": "Item",
+    "CatalogVersion": "Development",
+    "DisplayName": "BlackHawk",
+    "CustomData": "{\"resourceName\": \"BlackHawk\"}",
+    "VirtualCurrencyPrices": {
+      "SF": 500000,
+      "HD": 250
+    },
+    "Tags": []
+  },
+  {
+    "ItemId": "Bofos57",
+    "ItemClass": "Item",
+    "CatalogVersion": "Development",
+    "DisplayName": "Bofos57",
+    "CustomData": "{\"resourceName\": \"Bofos57\"}",
+    "VirtualCurrencyPrices": {
+      "SF": 500000,
+      "HD": 250
+    },
+    "Tags": []
+  },
+  {
+    "ItemId": "BrahMos",
+    "ItemClass": "Item",
+    "CatalogVersion": "Development",
+    "DisplayName": "BrahMos",
+    "CustomData": "{\"resourceName\": \"BrahMos\"}",
+    "VirtualCurrencyPrices": {
+      "SF": 500000,
+      "HD": 250
+    },
+    "Tags": []
+  },
+  {
+    "ItemId": "C70",
+    "ItemClass": "Item",
+    "CatalogVersion": "Development",
+    "DisplayName": "C70",
+    "CustomData": "{\"resourceName\": \"C70\"}",
+    "VirtualCurrencyPrices": {
+      "SF": 500000,
+      "HD": 250
+    },
+    "Tags": []
+  },
+  {
+    "ItemId": "CJ10",
+    "ItemClass": "Item",
+    "CatalogVersion": "Development",
+    "DisplayName": "CJ10",
+    "CustomData": "{\"resourceName\": \"CJ10\"}",
+    "VirtualCurrencyPrices": {
+      "SF": 500000,
+      "HD": 250
+    },
+    "Tags": []
+  },
+  {
+    "ItemId": "CJ20",
+    "ItemClass": "Item",
+    "CatalogVersion": "Development",
+    "DisplayName": "CJ20",
+    "CustomData": "{\"resourceName\": \"CJ20\"}",
+    "VirtualCurrencyPrices": {
+      "SF": 500000,
+      "HD": 250
+    },
+    "Tags": []
+  },
+  {
+    "ItemId": "DP65",
+    "ItemClass": "Item",
+    "CatalogVersion": "Development",
+    "DisplayName": "DP65",
+    "CustomData": "{\"resourceName\": \"DP65\"}",
+    "VirtualCurrencyPrices": {
+      "SF": 500000,
+      "HD": 250
+    },
+    "Tags": []
+  },
+  {
+    "ItemId": "EMPMissile",
+    "ItemClass": "Item",
+    "CatalogVersion": "Development",
+    "DisplayName": "EMPMissile",
+    "CustomData": "{\"resourceName\": \"EMPMissile\"}",
+    "VirtualCurrencyPrices": {
+      "SF": 500000,
+      "HD": 250
+    },
+    "Tags": []
+  },
+  {
+    "ItemId": "EMRG",
+    "ItemClass": "Item",
+    "CatalogVersion": "Development",
+    "DisplayName": "EMRG",
+    "CustomData": "{\"resourceName\": \"EMRG\"}",
+    "VirtualCurrencyPrices": {
+      "SF": 500000,
+      "HD": 250
+    },
+    "Tags": []
+  },
+  {
+    "ItemId": "F15",
+    "ItemClass": "Item",
+    "CatalogVersion": "Development",
+    "DisplayName": "F15",
+    "CustomData": "{\"resourceName\": \"F15\"}",
+    "VirtualCurrencyPrices": {
+      "SF": 500000,
+      "HD": 250
+    },
+    "Tags": []
+  },
+  {
+    "ItemId": "F18",
+    "ItemClass": "Item",
+    "CatalogVersion": "Development",
+    "DisplayName": "F18",
+    "CustomData": "{\"resourceName\": \"F18\"}",
+    "VirtualCurrencyPrices": {
+      "SF": 500000,
+      "HD": 250
+    },
+    "Tags": []
+  },
+  {
+    "ItemId": "F22",
+    "ItemClass": "Item",
+    "CatalogVersion": "Development",
+    "DisplayName": "F22",
+    "CustomData": "{\"resourceName\": \"F22\"}",
+    "VirtualCurrencyPrices": {
+      "SF": 500000,
+      "HD": 250
+    },
+    "Tags": []
+  },
+  {
+    "ItemId": "F35",
+    "ItemClass": "Item",
+    "CatalogVersion": "Development",
+    "DisplayName": "F35",
+    "CustomData": "{\"resourceName\": \"F35\"}",
+    "VirtualCurrencyPrices": {
+      "SF": 500000,
+      "HD": 250
+    },
+    "Tags": []
+  },
+  {
+    "ItemId": "F37",
+    "ItemClass": "Item",
+    "CatalogVersion": "Development",
+    "DisplayName": "F37",
+    "CustomData": "{\"resourceName\": \"F37\"}",
+    "VirtualCurrencyPrices": {
+      "SF": 500000,
+      "HD": 250
+    },
+    "Tags": []
+  },
+  {
+    "ItemId": "GAU17",
+    "ItemClass": "Item",
+    "CatalogVersion": "Development",
+    "DisplayName": "GAU17",
+    "CustomData": "{\"resourceName\": \"GAU17\"}",
+    "VirtualCurrencyPrices": {
+      "SF": 500000,
+      "HD": 250
+    },
+    "Tags": []
+  },
+  {
+    "ItemId": "GAU22",
+    "ItemClass": "Item",
+    "CatalogVersion": "Development",
+    "DisplayName": "GAU22",
+    "CustomData": "{\"resourceName\": \"GAU22\"}",
+    "VirtualCurrencyPrices": {
+      "SF": 500000,
+      "HD": 250
+    },
+    "Tags": []
+  },
+  {
+    "ItemId": "GAU8",
+    "ItemClass": "Item",
+    "CatalogVersion": "Development",
+    "DisplayName": "GAU8",
+    "CustomData": "{\"resourceName\": \"GAU8\"}",
+    "VirtualCurrencyPrices": {
+      "SF": 500000,
+      "HD": 250
+    },
+    "Tags": []
+  },
+  {
+    "ItemId": "GBU31",
+    "ItemClass": "Item",
+    "CatalogVersion": "Development",
+    "DisplayName": "GBU31",
+    "CustomData": "{\"resourceName\": \"GBU31\"}",
+    "VirtualCurrencyPrices": {
+      "SF": 500000,
+      "HD": 250
+    },
+    "Tags": []
+  },
+  {
+    "ItemId": "GSH23",
+    "ItemClass": "Item",
+    "CatalogVersion": "Development",
+    "DisplayName": "GSH23",
+    "CustomData": "{\"resourceName\": \"GSH23\"}",
+    "VirtualCurrencyPrices": {
+      "SF": 500000,
+      "HD": 250
+    },
+    "Tags": []
+  },
+  {
+    "ItemId": "GSH31",
+    "ItemClass": "Item",
+    "CatalogVersion": "Development",
+    "DisplayName": "GSH31",
+    "CustomData": "{\"resourceName\": \"GSH31\"}",
+    "VirtualCurrencyPrices": {
+      "SF": 500000,
+      "HD": 250
+    },
+    "Tags": []
+  },
+  {
+    "ItemId": "Gibka",
+    "ItemClass": "Item",
+    "CatalogVersion": "Development",
+    "DisplayName": "Gibka",
+    "CustomData": "{\"resourceName\": \"Gibka\"}",
+    "VirtualCurrencyPrices": {
+      "SF": 500000,
+      "HD": 250
+    },
+    "Tags": []
+  },
+  {
+    "ItemId": "HHQ10",
+    "ItemClass": "Item",
+    "CatalogVersion": "Development",
+    "DisplayName": "HHQ10",
+    "CustomData": "{\"resourceName\": \"HHQ10\"}",
+    "VirtualCurrencyPrices": {
+      "SF": 500000,
+      "HD": 250
+    },
+    "Tags": []
+  },
+  {
+    "ItemId": "HJ10",
+    "ItemClass": "Item",
+    "CatalogVersion": "Development",
+    "DisplayName": "HJ10",
+    "CustomData": "{\"resourceName\": \"HJ10\"}",
+    "VirtualCurrencyPrices": {
+      "SF": 500000,
+      "HD": 250
+    },
+    "Tags": []
+  },
+  {
+    "ItemId": "HPJ26",
+    "ItemClass": "Item",
+    "CatalogVersion": "Development",
+    "DisplayName": "HPJ26",
+    "CustomData": "{\"resourceName\": \"HPJ26\"}",
+    "VirtualCurrencyPrices": {
+      "SF": 500000,
+      "HD": 250
+    },
+    "Tags": []
+  },
+  {
+    "ItemId": "HPJ38",
+    "ItemClass": "Item",
+    "CatalogVersion": "Development",
+    "DisplayName": "HPJ38",
+    "CustomData": "{\"resourceName\": \"HPJ38\"}",
+    "VirtualCurrencyPrices": {
+      "SF": 500000,
+      "HD": 250
+    },
+    "Tags": []
+  },
+  {
+    "ItemId": "HQ7",
+    "ItemClass": "Item",
+    "CatalogVersion": "Development",
+    "DisplayName": "HQ7",
+    "CustomData": "{\"resourceName\": \"HQ7\"}",
+    "VirtualCurrencyPrices": {
+      "SF": 500000,
+      "HD": 250
+    },
+    "Tags": []
+  },
+  {
+    "ItemId": "HUWS",
+    "ItemClass": "Item",
+    "CatalogVersion": "Development",
+    "DisplayName": "HUWS",
+    "CustomData": "{\"resourceName\": \"HUWS\"}",
+    "VirtualCurrencyPrices": {
+      "SF": 500000,
+      "HD": 250
+    },
+    "Tags": []
+  },
+  {
+    "ItemId": "Harbin",
+    "ItemClass": "Item",
+    "CatalogVersion": "Development",
+    "DisplayName": "Harbin",
+    "CustomData": "{\"resourceName\": \"Harbin\"}",
+    "VirtualCurrencyPrices": {
+      "SF": 500000,
+      "HD": 250
+    },
+    "Tags": []
+  },
+  {
+    "ItemId": "Harpoon",
+    "ItemClass": "Item",
+    "CatalogVersion": "Development",
+    "DisplayName": "Harpoon",
+    "CustomData": "{\"resourceName\": \"Harpoon\"}",
+    "VirtualCurrencyPrices": {
+      "SF": 500000,
+      "HD": 250
+    },
+    "Tags": []
+  },
+  {
+    "ItemId": "Harrier",
+    "ItemClass": "Item",
+    "CatalogVersion": "Development",
+    "DisplayName": "Harrier",
+    "CustomData": "{\"resourceName\": \"Harrier\"}",
+    "VirtualCurrencyPrices": {
+      "SF": 500000,
+      "HD": 250
+    },
+    "Tags": []
+  },
+  {
+    "ItemId": "HelicopterLAU3",
+    "ItemClass": "Item",
+    "CatalogVersion": "Development",
+    "DisplayName": "HelicopterLAU3",
+    "CustomData": "{\"resourceName\": \"HelicopterLAU3\"}",
+    "VirtualCurrencyPrices": {
+      "SF": 500000,
+      "HD": 250
+    },
+    "Tags": []
+  },
+  {
+    "ItemId": "HelicopterMark50",
+    "ItemClass": "Item",
+    "CatalogVersion": "Development",
+    "DisplayName": "HelicopterMark50",
+    "CustomData": "{\"resourceName\": \"HelicopterMark50\"}",
+    "VirtualCurrencyPrices": {
+      "SF": 500000,
+      "HD": 250
+    },
+    "Tags": []
+  },
+  {
+    "ItemId": "HellFire",
+    "ItemClass": "Item",
+    "CatalogVersion": "Development",
+    "DisplayName": "HellFire",
+    "CustomData": "{\"resourceName\": \"HellFire\"}",
+    "VirtualCurrencyPrices": {
+      "SF": 500000,
+      "HD": 250
+    },
+    "Tags": []
+  },
+  {
+    "ItemId": "HitroleG",
+    "ItemClass": "Item",
+    "CatalogVersion": "Development",
+    "DisplayName": "HitroleG",
+    "CustomData": "{\"resourceName\": \"HitroleG\"}",
+    "VirtualCurrencyPrices": {
+      "SF": 500000,
+      "HD": 250
+    },
+    "Tags": []
+  },
+  {
+    "ItemId": "Invictus",
+    "ItemClass": "Item",
+    "CatalogVersion": "Development",
+    "DisplayName": "Invictus",
+    "CustomData": "{\"resourceName\": \"Invictus\"}",
+    "VirtualCurrencyPrices": {
+      "SF": 500000,
+      "HD": 250
+    },
+    "Tags": []
+  },
+  {
+    "ItemId": "J10",
+    "ItemClass": "Item",
+    "CatalogVersion": "Development",
+    "DisplayName": "J10",
+    "CustomData": "{\"resourceName\": \"J10\"}",
+    "VirtualCurrencyPrices": {
+      "SF": 500000,
+      "HD": 250
+    },
+    "Tags": []
+  },
+  {
+    "ItemId": "J15",
+    "ItemClass": "Item",
+    "CatalogVersion": "Development",
+    "DisplayName": "J15",
+    "CustomData": "{\"resourceName\": \"J15\"}",
+    "VirtualCurrencyPrices": {
+      "SF": 500000,
+      "HD": 250
+    },
+    "Tags": []
+  },
+  {
+    "ItemId": "J15Missiles",
+    "ItemClass": "Item",
+    "CatalogVersion": "Development",
+    "DisplayName": "J15Missiles",
+    "CustomData": "{\"resourceName\": \"J15Missiles\"}",
+    "VirtualCurrencyPrices": {
+      "SF": 500000,
+      "HD": 250
+    },
+    "Tags": []
+  },
+  {
+    "ItemId": "K13",
+    "ItemClass": "Item",
+    "CatalogVersion": "Development",
+    "DisplayName": "K13",
+    "CustomData": "{\"resourceName\": \"K13\"}",
+    "VirtualCurrencyPrices": {
+      "SF": 500000,
+      "HD": 250
+    },
+    "Tags": []
+  },
+  {
+    "ItemId": "KA27",
+    "ItemClass": "Item",
+    "CatalogVersion": "Development",
+    "DisplayName": "KA27",
+    "CustomData": "{\"resourceName\": \"KA27\"}",
+    "VirtualCurrencyPrices": {
+      "SF": 500000,
+      "HD": 250
+    },
+    "Tags": []
+  },
+  {
+    "ItemId": "KA52",
+    "ItemClass": "Item",
+    "CatalogVersion": "Development",
+    "DisplayName": "KA52",
+    "CustomData": "{\"resourceName\": \"KA52\"}",
+    "VirtualCurrencyPrices": {
+      "SF": 500000,
+      "HD": 250
+    },
+    "Tags": []
+  },
+  {
+    "ItemId": "KA58",
+    "ItemClass": "Item",
+    "CatalogVersion": "Development",
+    "DisplayName": "KA58",
+    "CustomData": "{\"resourceName\": \"KA58\"}",
+    "VirtualCurrencyPrices": {
+      "SF": 500000,
+      "HD": 250
+    },
+    "Tags": []
+  },
+  {
+    "ItemId": "KA582A42",
+    "ItemClass": "Item",
+    "CatalogVersion": "Development",
+    "DisplayName": "KA582A42",
+    "CustomData": "{\"resourceName\": \"KA582A42\"}",
+    "VirtualCurrencyPrices": {
+      "SF": 500000,
+      "HD": 250
+    },
+    "Tags": []
+  },
+  {
+    "ItemId": "KAB1500",
+    "ItemClass": "Item",
+    "CatalogVersion": "Development",
+    "DisplayName": "KAB1500",
+    "CustomData": "{\"resourceName\": \"KAB1500\"}",
+    "VirtualCurrencyPrices": {
+      "SF": 500000,
+      "HD": 250
+    },
+    "Tags": []
+  },
+  {
+    "ItemId": "KAB500",
+    "ItemClass": "Item",
+    "CatalogVersion": "Development",
+    "DisplayName": "KAB500",
+    "CustomData": "{\"resourceName\": \"KAB500\"}",
+    "VirtualCurrencyPrices": {
+      "SF": 500000,
+      "HD": 250
+    },
+    "Tags": []
+  },
+  {
+    "ItemId": "Kalibr",
+    "ItemClass": "Item",
+    "CatalogVersion": "Development",
+    "DisplayName": "Kalibr",
+    "CustomData": "{\"resourceName\": \"Kalibr\"}",
+    "VirtualCurrencyPrices": {
+      "SF": 500000,
+      "HD": 250
+    },
+    "Tags": []
+  },
+  {
+    "ItemId": "Kashtan",
+    "ItemClass": "Item",
+    "CatalogVersion": "Development",
+    "DisplayName": "Kashtan",
+    "CustomData": "{\"resourceName\": \"Kashtan\"}",
+    "VirtualCurrencyPrices": {
+      "SF": 500000,
+      "HD": 250
+    },
+    "Tags": []
+  },
+  {
+    "ItemId": "KashtanM",
+    "ItemClass": "Item",
+    "CatalogVersion": "Development",
+    "DisplayName": "KashtanM",
+    "CustomData": "{\"resourceName\": \"KashtanM\"}",
+    "VirtualCurrencyPrices": {
+      "SF": 500000,
+      "HD": 250
+    },
+    "Tags": []
+  },
+  {
+    "ItemId": "Koalitsiya",
+    "ItemClass": "Item",
+    "CatalogVersion": "Development",
+    "DisplayName": "Koalitsiya",
+    "CustomData": "{\"resourceName\": \"Koalitsiya\"}",
+    "VirtualCurrencyPrices": {
+      "SF": 500000,
+      "HD": 250
+    },
+    "Tags": []
+  },
+  {
+    "ItemId": "M197",
+    "ItemClass": "Item",
+    "CatalogVersion": "Development",
+    "DisplayName": "M197",
+    "CustomData": "{\"resourceName\": \"M197\"}",
+    "VirtualCurrencyPrices": {
+      "SF": 500000,
+      "HD": 250
+    },
+    "Tags": []
+  },
+  {
+    "ItemId": "M230",
+    "ItemClass": "Item",
+    "CatalogVersion": "Development",
+    "DisplayName": "M230",
+    "CustomData": "{\"resourceName\": \"M230\"}",
+    "VirtualCurrencyPrices": {
+      "SF": 500000,
+      "HD": 250
+    },
+    "Tags": []
+  },
+  {
+    "ItemId": "M242",
+    "ItemClass": "Item",
+    "CatalogVersion": "Development",
+    "DisplayName": "M242",
+    "CustomData": "{\"resourceName\": \"M242\"}",
+    "VirtualCurrencyPrices": {
+      "SF": 500000,
+      "HD": 250
+    },
+    "Tags": []
+  },
+  {
+    "ItemId": "MIG29",
+    "ItemClass": "Item",
+    "CatalogVersion": "Development",
+    "DisplayName": "MIG29",
+    "CustomData": "{\"resourceName\": \"MIG29\"}",
+    "VirtualCurrencyPrices": {
+      "SF": 500000,
+      "HD": 250
+    },
+    "Tags": []
+  },
+  {
+    "ItemId": "MK19",
+    "ItemClass": "Item",
+    "CatalogVersion": "Development",
+    "DisplayName": "MK19",
+    "CustomData": "{\"resourceName\": \"MK19\"}",
+    "VirtualCurrencyPrices": {
+      "SF": 500000,
+      "HD": 250
+    },
+    "Tags": []
+  },
+  {
+    "ItemId": "MK208",
+    "ItemClass": "Item",
+    "CatalogVersion": "Development",
+    "DisplayName": "MK208",
+    "CustomData": "{\"resourceName\": \"MK208\"}",
+    "VirtualCurrencyPrices": {
+      "SF": 500000,
+      "HD": 250
+    },
+    "Tags": []
+  },
+  {
+    "ItemId": "MK46",
+    "ItemClass": "Item",
+    "CatalogVersion": "Development",
+    "DisplayName": "MK46",
+    "CustomData": "{\"resourceName\": \"MK46\"}",
+    "VirtualCurrencyPrices": {
+      "SF": 500000,
+      "HD": 250
+    },
+    "Tags": []
+  },
+  {
+    "ItemId": "MK82",
+    "ItemClass": "Item",
+    "CatalogVersion": "Development",
+    "DisplayName": "MK82",
+    "CustomData": "{\"resourceName\": \"MK82\"}",
+    "VirtualCurrencyPrices": {
+      "SF": 500000,
+      "HD": 250
+    },
+    "Tags": []
+  },
+  {
+    "ItemId": "MQ9",
+    "ItemClass": "Item",
+    "CatalogVersion": "Development",
+    "DisplayName": "MQ9",
+    "CustomData": "{\"resourceName\": \"MQ9\"}",
+    "VirtualCurrencyPrices": {
+      "SF": 500000,
+      "HD": 250
+    },
+    "Tags": []
+  },
+  {
+    "ItemId": "Mark45",
+    "ItemClass": "Item",
+    "CatalogVersion": "Development",
+    "DisplayName": "Mark45",
+    "CustomData": "{\"resourceName\": \"Mark45\"}",
+    "VirtualCurrencyPrices": {
+      "SF": 500000,
+      "HD": 250
+    },
+    "Tags": []
+  },
+  {
+    "ItemId": "Mark45Mod4",
+    "ItemClass": "Item",
+    "CatalogVersion": "Development",
+    "DisplayName": "Mark45Mod4",
+    "CustomData": "{\"resourceName\": \"Mark45Mod4\"}",
+    "VirtualCurrencyPrices": {
+      "SF": 500000,
+      "HD": 250
+    },
+    "Tags": []
+  },
+  {
+    "ItemId": "Mark50",
+    "ItemClass": "Item",
+    "CatalogVersion": "Development",
+    "DisplayName": "Mark50",
+    "CustomData": "{\"resourceName\": \"Mark50\"}",
+    "VirtualCurrencyPrices": {
+      "SF": 500000,
+      "HD": 250
+    },
+    "Tags": []
+  },
+  {
+    "ItemId": "Moskit",
+    "ItemClass": "Item",
+    "CatalogVersion": "Development",
+    "DisplayName": "Moskit",
+    "CustomData": "{\"resourceName\": \"Moskit\"}",
+    "VirtualCurrencyPrices": {
+      "SF": 500000,
+      "HD": 250
+    },
+    "Tags": []
+  },
+  {
+    "ItemId": "OSAM",
+    "ItemClass": "Item",
+    "CatalogVersion": "Development",
+    "DisplayName": "OSAM",
+    "CustomData": "{\"resourceName\": \"OSAM\"}",
+    "VirtualCurrencyPrices": {
+      "SF": 500000,
+      "HD": 250
+    },
+    "Tags": []
+  },
+  {
+    "ItemId": "OTOMelara",
+    "ItemClass": "Item",
+    "CatalogVersion": "Development",
+    "DisplayName": "OTOMelara",
+    "CustomData": "{\"resourceName\": \"OTOMelara\"}",
+    "VirtualCurrencyPrices": {
+      "SF": 500000,
+      "HD": 250
+    },
+    "Tags": []
+  },
+  {
+    "ItemId": "OerlikonKCB",
+    "ItemClass": "Item",
+    "CatalogVersion": "Development",
+    "DisplayName": "OerlikonKCB",
+    "CustomData": "{\"resourceName\": \"OerlikonKCB\"}",
+    "VirtualCurrencyPrices": {
+      "SF": 500000,
+      "HD": 250
+    },
+    "Tags": []
+  },
+  {
+    "ItemId": "OerlikonMillenium",
+    "ItemClass": "Item",
+    "CatalogVersion": "Development",
+    "DisplayName": "OerlikonMillenium",
+    "CustomData": "{\"resourceName\": \"OerlikonMillenium\"}",
+    "VirtualCurrencyPrices": {
+      "SF": 500000,
+      "HD": 250
+    },
+    "Tags": []
+  },
+  {
+    "ItemId": "Onix",
+    "ItemClass": "Item",
+    "CatalogVersion": "Development",
+    "DisplayName": "Onix",
+    "CustomData": "{\"resourceName\": \"Onix\"}",
+    "VirtualCurrencyPrices": {
+      "SF": 500000,
+      "HD": 250
+    },
+    "Tags": []
+  },
+  {
+    "ItemId": "OnixCluster",
+    "ItemClass": "Item",
+    "CatalogVersion": "Development",
+    "DisplayName": "OnixCluster",
+    "CustomData": "{\"resourceName\": \"OnixCluster\"}",
+    "VirtualCurrencyPrices": {
+      "SF": 500000,
+      "HD": 250
+    },
+    "Tags": []
+  },
+  {
+    "ItemId": "Osprey",
+    "ItemClass": "Item",
+    "CatalogVersion": "Development",
+    "DisplayName": "Osprey",
+    "CustomData": "{\"resourceName\": \"Osprey\"}",
+    "VirtualCurrencyPrices": {
+      "SF": 500000,
+      "HD": 250
+    },
+    "Tags": []
+  },
+  {
+    "ItemId": "P700Granit",
+    "ItemClass": "Item",
+    "CatalogVersion": "Development",
+    "DisplayName": "P700Granit",
+    "CustomData": "{\"resourceName\": \"P700Granit\"}",
+    "VirtualCurrencyPrices": {
+      "SF": 500000,
+      "HD": 250
+    },
+    "Tags": []
+  },
+  {
+    "ItemId": "PL8",
+    "ItemClass": "Item",
+    "CatalogVersion": "Development",
+    "DisplayName": "PL8",
+    "CustomData": "{\"resourceName\": \"PL8\"}",
+    "VirtualCurrencyPrices": {
+      "SF": 500000,
+      "HD": 250
+    },
+    "Tags": []
+  },
+  {
+    "ItemId": "PLAB100",
+    "ItemClass": "Item",
+    "CatalogVersion": "Development",
+    "DisplayName": "PLAB100",
+    "CustomData": "{\"resourceName\": \"PLAB100\"}",
+    "VirtualCurrencyPrices": {
+      "SF": 500000,
+      "HD": 250
+    },
+    "Tags": []
+  },
+  {
+    "ItemId": "PTUR",
+    "ItemClass": "Item",
+    "CatalogVersion": "Development",
+    "DisplayName": "PTUR",
+    "CustomData": "{\"resourceName\": \"PTUR\"}",
+    "VirtualCurrencyPrices": {
+      "SF": 500000,
+      "HD": 250
+    },
+    "Tags": []
+  },
+  {
+    "ItemId": "Phalax",
+    "ItemClass": "Item",
+    "CatalogVersion": "Development",
+    "DisplayName": "Phalax",
+    "CustomData": "{\"resourceName\": \"Phalax\"}",
+    "VirtualCurrencyPrices": {
+      "SF": 500000,
+      "HD": 250
+    },
+    "Tags": []
+  },
+  {
+    "ItemId": "R77",
+    "ItemClass": "Item",
+    "CatalogVersion": "Development",
+    "DisplayName": "R77",
+    "CustomData": "{\"resourceName\": \"R77\"}",
+    "VirtualCurrencyPrices": {
+      "SF": 500000,
+      "HD": 250
+    },
+    "Tags": []
+  },
+  {
+    "ItemId": "RAH66",
+    "ItemClass": "Item",
+    "CatalogVersion": "Development",
+    "DisplayName": "RAH66",
+    "CustomData": "{\"resourceName\": \"RAH66\"}",
+    "VirtualCurrencyPrices": {
+      "SF": 500000,
+      "HD": 250
+    },
+    "Tags": []
+  },
+  {
+    "ItemId": "RBU1000",
+    "ItemClass": "Item",
+    "CatalogVersion": "Development",
+    "DisplayName": "RBU1000",
+    "CustomData": "{\"resourceName\": \"RBU1000\"}",
+    "VirtualCurrencyPrices": {
+      "SF": 500000,
+      "HD": 250
+    },
+    "Tags": []
+  },
+  {
+    "ItemId": "RBU12000",
+    "ItemClass": "Item",
+    "CatalogVersion": "Development",
+    "DisplayName": "RBU12000",
+    "CustomData": "{\"resourceName\": \"RBU12000\"}",
+    "VirtualCurrencyPrices": {
+      "SF": 500000,
+      "HD": 250
+    },
+    "Tags": []
+  },
+  {
+    "ItemId": "RBU6000",
+    "ItemClass": "Item",
+    "CatalogVersion": "Development",
+    "DisplayName": "RBU6000",
+    "CustomData": "{\"resourceName\": \"RBU6000\"}",
+    "VirtualCurrencyPrices": {
+      "SF": 500000,
+      "HD": 250
+    },
+    "Tags": []
+  },
+  {
+    "ItemId": "RGM184",
+    "ItemClass": "Item",
+    "CatalogVersion": "Development",
+    "DisplayName": "RGM184",
+    "CustomData": "{\"resourceName\": \"RGM184\"}",
+    "VirtualCurrencyPrices": {
+      "SF": 500000,
+      "HD": 250
+    },
+    "Tags": []
+  },
+  {
+    "ItemId": "RIM116",
+    "ItemClass": "Item",
+    "CatalogVersion": "Development",
+    "DisplayName": "RIM116",
+    "CustomData": "{\"resourceName\": \"RIM116\"}",
+    "VirtualCurrencyPrices": {
+      "SF": 500000,
+      "HD": 250
+    },
+    "Tags": []
+  },
+  {
+    "ItemId": "RIM161",
+    "ItemClass": "Item",
+    "CatalogVersion": "Development",
+    "DisplayName": "RIM161",
+    "CustomData": "{\"resourceName\": \"RIM161\"}",
+    "VirtualCurrencyPrices": {
+      "SF": 500000,
+      "HD": 250
+    },
+    "Tags": []
+  },
+  {
+    "ItemId": "RIM7",
+    "ItemClass": "Item",
+    "CatalogVersion": "Development",
+    "DisplayName": "RIM7",
+    "CustomData": "{\"resourceName\": \"RIM7\"}",
+    "VirtualCurrencyPrices": {
+      "SF": 500000,
+      "HD": 250
+    },
+    "Tags": []
+  },
+  {
+    "ItemId": "RUM139",
+    "ItemClass": "Item",
+    "CatalogVersion": "Development",
+    "DisplayName": "RUM139",
+    "CustomData": "{\"resourceName\": \"RUM139\"}",
+    "VirtualCurrencyPrices": {
+      "SF": 500000,
+      "HD": 250
+    },
+    "Tags": []
+  },
+  {
+    "ItemId": "RUR5ASROC",
+    "ItemClass": "Item",
+    "CatalogVersion": "Development",
+    "DisplayName": "RUR5ASROC",
+    "CustomData": "{\"resourceName\": \"RUR5ASROC\"}",
+    "VirtualCurrencyPrices": {
+      "SF": 500000,
+      "HD": 250
+    },
+    "Tags": []
+  },
+  {
+    "ItemId": "RUR5BSROC",
+    "ItemClass": "Item",
+    "CatalogVersion": "Development",
+    "DisplayName": "RUR5BSROC",
+    "CustomData": "{\"resourceName\": \"RUR5BSROC\"}",
+    "VirtualCurrencyPrices": {
+      "SF": 500000,
+      "HD": 250
+    },
+    "Tags": []
+  },
+  {
+    "ItemId": "Railgun",
+    "ItemClass": "Item",
+    "CatalogVersion": "Development",
+    "DisplayName": "Railgun",
+    "CustomData": "{\"resourceName\": \"Railgun\"}",
+    "VirtualCurrencyPrices": {
+      "SF": 500000,
+      "HD": 250
+    },
+    "Tags": []
+  },
+  {
+    "ItemId": "S97Raider",
+    "ItemClass": "Item",
+    "CatalogVersion": "Development",
+    "DisplayName": "S97Raider",
+    "CustomData": "{\"resourceName\": \"S97Raider\"}",
+    "VirtualCurrencyPrices": {
+      "SF": 500000,
+      "HD": 250
+    },
+    "Tags": []
+  },
+  {
+    "ItemId": "SPEAR3",
+    "ItemClass": "Item",
+    "CatalogVersion": "Development",
+    "DisplayName": "SPEAR3",
+    "CustomData": "{\"resourceName\": \"SPEAR3\"}",
+    "VirtualCurrencyPrices": {
+      "SF": 500000,
+      "HD": 250
+    },
+    "Tags": []
+  },
+  {
+    "ItemId": "SU34",
+    "ItemClass": "Item",
+    "CatalogVersion": "Development",
+    "DisplayName": "SU34",
+    "CustomData": "{\"resourceName\": \"SU34\"}",
+    "VirtualCurrencyPrices": {
+      "SF": 500000,
+      "HD": 250
+    },
+    "Tags": []
+  },
+  {
+    "ItemId": "SU57A",
+    "ItemClass": "Item",
+    "CatalogVersion": "Development",
+    "DisplayName": "SU57A",
+    "CustomData": "{\"resourceName\": \"SU57A\"}",
+    "VirtualCurrencyPrices": {
+      "SF": 500000,
+      "HD": 250
+    },
+    "Tags": []
+  },
+  {
+    "ItemId": "SU57B",
+    "ItemClass": "Item",
+    "CatalogVersion": "Development",
+    "DisplayName": "SU57B",
+    "CustomData": "{\"resourceName\": \"SU57B\"}",
+    "VirtualCurrencyPrices": {
+      "SF": 500000,
+      "HD": 250
+    },
+    "Tags": []
+  },
+  {
+    "ItemId": "SeaRAM",
+    "ItemClass": "Item",
+    "CatalogVersion": "Development",
+    "DisplayName": "SeaRAM",
+    "CustomData": "{\"resourceName\": \"SeaRAM\"}",
+    "VirtualCurrencyPrices": {
+      "SF": 500000,
+      "HD": 250
+    },
+    "Tags": []
+  },
+  {
+    "ItemId": "Shkval",
+    "ItemClass": "Item",
+    "CatalogVersion": "Development",
+    "DisplayName": "Shkval",
+    "CustomData": "{\"resourceName\": \"Shkval\"}",
+    "VirtualCurrencyPrices": {
+      "SF": 500000,
+      "HD": 250
+    },
+    "Tags": []
+  },
+  {
+    "ItemId": "TA5356",
+    "ItemClass": "Item",
+    "CatalogVersion": "Development",
+    "DisplayName": "TA5356",
+    "CustomData": "{\"resourceName\": \"TA5356\"}",
+    "VirtualCurrencyPrices": {
+      "SF": 500000,
+      "HD": 250
+    },
+    "Tags": []
+  },
+  {
+    "ItemId": "Tomahawk",
+    "ItemClass": "Item",
+    "CatalogVersion": "Development",
+    "DisplayName": "Tomahawk",
+    "CustomData": "{\"resourceName\": \"Tomahawk\"}",
+    "VirtualCurrencyPrices": {
+      "SF": 500000,
+      "HD": 250
+    },
+    "Tags": []
+  },
+  {
+    "ItemId": "TomahawkNuke",
+    "ItemClass": "Item",
+    "CatalogVersion": "Development",
+    "DisplayName": "TomahawkNuke",
+    "CustomData": "{\"resourceName\": \"TomahawkNuke\"}",
+    "VirtualCurrencyPrices": {
+      "SF": 500000,
+      "HD": 250
+    },
+    "Tags": []
+  },
+  {
+    "ItemId": "Type1130",
+    "ItemClass": "Item",
+    "CatalogVersion": "Development",
+    "DisplayName": "Type1130",
+    "CustomData": "{\"resourceName\": \"Type1130\"}",
+    "VirtualCurrencyPrices": {
+      "SF": 500000,
+      "HD": 250
+    },
+    "Tags": []
+  },
+  {
+    "ItemId": "Type210",
+    "ItemClass": "Item",
+    "CatalogVersion": "Development",
+    "DisplayName": "Type210",
+    "CustomData": "{\"resourceName\": \"Type210\"}",
+    "VirtualCurrencyPrices": {
+      "SF": 500000,
+      "HD": 250
+    },
+    "Tags": []
+  },
+  {
+    "ItemId": "Type730",
+    "ItemClass": "Item",
+    "CatalogVersion": "Development",
+    "DisplayName": "Type730",
+    "CustomData": "{\"resourceName\": \"Type730\"}",
+    "VirtualCurrencyPrices": {
+      "SF": 500000,
+      "HD": 250
+    },
+    "Tags": []
+  },
+  {
+    "ItemId": "Uragan",
+    "ItemClass": "Item",
+    "CatalogVersion": "Development",
+    "DisplayName": "Uragan",
+    "CustomData": "{\"resourceName\": \"Uragan\"}",
+    "VirtualCurrencyPrices": {
+      "SF": 500000,
+      "HD": 250
+    },
+    "Tags": []
+  },
+  {
+    "ItemId": "Vulcan",
+    "ItemClass": "Item",
+    "CatalogVersion": "Development",
+    "DisplayName": "Vulcan",
+    "CustomData": "{\"resourceName\": \"Vulcan\"}",
+    "VirtualCurrencyPrices": {
+      "SF": 500000,
+      "HD": 250
+    },
+    "Tags": []
+  },
+  {
+    "ItemId": "X35",
+    "ItemClass": "Item",
+    "CatalogVersion": "Development",
+    "DisplayName": "X35",
+    "CustomData": "{\"resourceName\": \"X35\"}",
+    "VirtualCurrencyPrices": {
+      "SF": 500000,
+      "HD": 250
+    },
+    "Tags": []
+  },
+  {
+    "ItemId": "X47B",
+    "ItemClass": "Item",
+    "CatalogVersion": "Development",
+    "DisplayName": "X47B",
+    "CustomData": "{\"resourceName\": \"X47B\"}",
+    "VirtualCurrencyPrices": {
+      "SF": 500000,
+      "HD": 250
+    },
+    "Tags": []
+  },
+  {
+    "ItemId": "XM301",
+    "ItemClass": "Item",
+    "CatalogVersion": "Development",
+    "DisplayName": "XM301",
+    "CustomData": "{\"resourceName\": \"XM301\"}",
+    "VirtualCurrencyPrices": {
+      "SF": 500000,
+      "HD": 250
+    },
+    "Tags": []
+  },
+  {
+    "ItemId": "YJ18",
+    "ItemClass": "Item",
+    "CatalogVersion": "Development",
+    "DisplayName": "YJ18",
+    "CustomData": "{\"resourceName\": \"YJ18\"}",
+    "VirtualCurrencyPrices": {
+      "SF": 500000,
+      "HD": 250
+    },
+    "Tags": []
+  },
+  {
+    "ItemId": "Yamato127mm",
+    "ItemClass": "Item",
+    "CatalogVersion": "Development",
+    "DisplayName": "Yamato127mm",
+    "CustomData": "{\"resourceName\": \"Yamato127mm\"}",
+    "VirtualCurrencyPrices": {
+      "SF": 500000,
+      "HD": 250
+    },
+    "Tags": []
+  },
+  {
+    "ItemId": "Yamato13mm",
+    "ItemClass": "Item",
+    "CatalogVersion": "Development",
+    "DisplayName": "Yamato13mm",
+    "CustomData": "{\"resourceName\": \"Yamato13mm\"}",
+    "VirtualCurrencyPrices": {
+      "SF": 500000,
+      "HD": 250
+    },
+    "Tags": []
+  },
+  {
+    "ItemId": "Yamato155mm",
+    "ItemClass": "Item",
+    "CatalogVersion": "Development",
+    "DisplayName": "Yamato155mm",
+    "CustomData": "{\"resourceName\": \"Yamato155mm\"}",
+    "VirtualCurrencyPrices": {
+      "SF": 500000,
+      "HD": 250
+    },
+    "Tags": []
+  },
+  {
+    "ItemId": "Yamato460mm",
+    "ItemClass": "Item",
+    "CatalogVersion": "Development",
+    "DisplayName": "Yamato460mm",
+    "CustomData": "{\"resourceName\": \"Yamato460mm\"}",
+    "VirtualCurrencyPrices": {
+      "SF": 500000,
+      "HD": 250
+    },
+    "Tags": []
+  },
+  {
+    "ItemId": "Yamato52mm",
+    "ItemClass": "Item",
+    "CatalogVersion": "Development",
+    "DisplayName": "Yamato52mm",
+    "CustomData": "{\"resourceName\": \"Yamato52mm\"}",
+    "VirtualCurrencyPrices": {
+      "SF": 500000,
+      "HD": 250
+    },
+    "Tags": []
+  },
+  {
+    "ItemId": "YamatoAA27mm",
+    "ItemClass": "Item",
+    "CatalogVersion": "Development",
+    "DisplayName": "YamatoAA27mm",
+    "CustomData": "{\"resourceName\": \"YamatoAA27mm\"}",
+    "VirtualCurrencyPrices": {
+      "SF": 500000,
+      "HD": 250
+    },
+    "Tags": []
+  },
+  {
+    "ItemId": "YamatoAircraft",
+    "ItemClass": "Item",
+    "CatalogVersion": "Development",
+    "DisplayName": "YamatoAircraft",
+    "CustomData": "{\"resourceName\": \"YamatoAircraft\"}",
+    "VirtualCurrencyPrices": {
+      "SF": 500000,
+      "HD": 250
+    },
+    "Tags": []
+  },
+  {
+    "ItemId": "Z10",
+    "ItemClass": "Item",
+    "CatalogVersion": "Development",
+    "DisplayName": "Z10",
+    "CustomData": "{\"resourceName\": \"Z10\"}",
+    "VirtualCurrencyPrices": {
+      "SF": 500000,
+      "HD": 250
+    },
+    "Tags": []
+  },
+  {
+    "ItemId": "Z19",
+    "ItemClass": "Item",
+    "CatalogVersion": "Development",
+    "DisplayName": "Z19",
+    "CustomData": "{\"resourceName\": \"Z19\"}",
+    "VirtualCurrencyPrices": {
+      "SF": 500000,
+      "HD": 250
+    },
+    "Tags": []
+  },
+  {
+    "ItemId": "Z19M197",
+    "ItemClass": "Item",
+    "CatalogVersion": "Development",
+    "DisplayName": "Z19M197",
+    "CustomData": "{\"resourceName\": \"Z19M197\"}",
+    "VirtualCurrencyPrices": {
+      "SF": 500000,
+      "HD": 250
+    },
+    "Tags": []
+  },
+  {
+    "ItemId": "RepairKit",
+    "ItemClass": "Consumable",
+    "CatalogVersion": "Development",
+    "DisplayName": "Repair Kit",
+    "Consumable": {
+      "UsageCount": 1
+    },
+    "VirtualCurrencyPrices": {
+      "SF": 25000,
+      "HD": 25
+    },
+    "IsStackable": true
+  },
+  {
+    "ItemId": "MissileDecoy",
+    "ItemClass": "Consumable",
+    "CatalogVersion": "Development",
+    "DisplayName": "Missile Decoy",
+    "Consumable": {
+      "UsageCount": 1
+    },
+    "VirtualCurrencyPrices": {
+      "SF": 25000,
+      "HD": 25
+    },
+    "IsStackable": true
+  }
+]

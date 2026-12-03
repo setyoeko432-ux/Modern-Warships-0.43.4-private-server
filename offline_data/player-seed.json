@@ -1,0 +1,5634 @@
+{
+  "inventory": [
+    {
+      "ItemId": "ArleighBurke",
+      "ItemInstanceId": "local-ship-arleigh",
+      "ItemClass": "Ship",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0"
+      }
+    },
+    {
+      "ItemId": "Tomahawk",
+      "ItemInstanceId": "local-equip-0",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-ship-arleigh",
+        "EquippedSlot": "0",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "Tomahawk",
+      "ItemInstanceId": "local-equip-1",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-ship-arleigh",
+        "EquippedSlot": "1",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "Mark45",
+      "ItemInstanceId": "local-equip-2",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-ship-arleigh",
+        "EquippedSlot": "2",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "MK19",
+      "ItemInstanceId": "local-equip-3",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-ship-arleigh",
+        "EquippedSlot": "3",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "Phalax",
+      "ItemInstanceId": "local-equip-4",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-ship-arleigh",
+        "EquippedSlot": "4",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "Phalax",
+      "ItemInstanceId": "local-equip-5",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-ship-arleigh",
+        "EquippedSlot": "5",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "AH64",
+      "ItemInstanceId": "local-equip-6",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-ship-arleigh",
+        "EquippedSlot": "6",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "2A42",
+      "ItemInstanceId": "local-unlocked-24742df86f13e3e1f35a",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "9K502",
+      "ItemInstanceId": "local-unlocked-baab7e69316c4e180014",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "A190",
+      "ItemInstanceId": "local-unlocked-8ce8577525c170eb94a7",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "AGM158",
+      "ItemInstanceId": "local-unlocked-d5ddf8240fc8097db2c2",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "AGM88Harm",
+      "ItemInstanceId": "local-unlocked-a1e123fcbde8bb63e9a6",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "AIM4",
+      "ItemInstanceId": "local-unlocked-d30d1f32134a83727727",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "AIM9",
+      "ItemInstanceId": "local-unlocked-fbc94ab6e7b9612dea00",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "AK100",
+      "ItemInstanceId": "local-unlocked-449a34a0a591120227a9",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "AK130",
+      "ItemInstanceId": "local-unlocked-ccb8b056c86ad5ac5a27",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "AK130Buckshot",
+      "ItemInstanceId": "local-unlocked-1b01b64bb42008efd9aa",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "AK176MA",
+      "ItemInstanceId": "local-unlocked-5aebcd0332c687b868a5",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "AK630",
+      "ItemInstanceId": "local-unlocked-67d60334ec53b8daea47",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "AK6302",
+      "ItemInstanceId": "local-unlocked-06badc1bf0123b91fd58",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "ANSEQ3",
+      "ItemInstanceId": "local-unlocked-3d8d36a375616b102ec9",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "Aden",
+      "ItemInstanceId": "local-unlocked-3b8f33fd56b578c19465",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "AircraftLAU3",
+      "ItemInstanceId": "local-unlocked-c9418a28541e6f818ea7",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "AircraftMark50",
+      "ItemInstanceId": "local-unlocked-3640113e6551a21ee697",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "AircraftX35",
+      "ItemInstanceId": "local-unlocked-084fa6644f8fb2036500",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "BlackHawk",
+      "ItemInstanceId": "local-unlocked-3e4ad05430bae86e7939",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "Bofos57",
+      "ItemInstanceId": "local-unlocked-0c2a197c9ae524c6e8e9",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "BrahMos",
+      "ItemInstanceId": "local-unlocked-79bcbbedada45dbfe7b7",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "C70",
+      "ItemInstanceId": "local-unlocked-184f477d7ed10a857797",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "CJ10",
+      "ItemInstanceId": "local-unlocked-daebf30757af05ceeb32",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "CJ20",
+      "ItemInstanceId": "local-unlocked-06e76de67d575dd8d94f",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "DP65",
+      "ItemInstanceId": "local-unlocked-8153f36923056bd320c4",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "EMPMissile",
+      "ItemInstanceId": "local-unlocked-3f81dd657c68005395c6",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "EMRG",
+      "ItemInstanceId": "local-unlocked-4a44979c69557d4127b7",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "F15",
+      "ItemInstanceId": "local-unlocked-d336ee1af19f39dcd7cb",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "F18",
+      "ItemInstanceId": "local-unlocked-fc1a5c098923008606e1",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "F22",
+      "ItemInstanceId": "local-unlocked-4a522b482a62ef105412",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "F35",
+      "ItemInstanceId": "local-unlocked-80897f043c3a9ef30cec",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "F37",
+      "ItemInstanceId": "local-unlocked-ab57c80107040a55c200",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "GAU17",
+      "ItemInstanceId": "local-unlocked-586a2c13fc6929310974",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "GAU22",
+      "ItemInstanceId": "local-unlocked-be4b4487fc4bc41a517d",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "GAU8",
+      "ItemInstanceId": "local-unlocked-d06906c4b7342024dfc2",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "GBU31",
+      "ItemInstanceId": "local-unlocked-595cb5782e29346ad58d",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "GSH23",
+      "ItemInstanceId": "local-unlocked-96052d19f457dede99f2",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "GSH31",
+      "ItemInstanceId": "local-unlocked-d4d0a17abc063821b2de",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "Gibka",
+      "ItemInstanceId": "local-unlocked-841568bcfd369f939a93",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "HHQ10",
+      "ItemInstanceId": "local-unlocked-626a39aebb6b091be0fa",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "HJ10",
+      "ItemInstanceId": "local-unlocked-2711cc3cc0bb0ebc96ef",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "HPJ26",
+      "ItemInstanceId": "local-unlocked-6026b5171b598b7ea672",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "HPJ38",
+      "ItemInstanceId": "local-unlocked-ab6411289f98120d0b74",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "HQ7",
+      "ItemInstanceId": "local-unlocked-e7b3286726440143bd79",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "HUWS",
+      "ItemInstanceId": "local-unlocked-c920e43de443e6383f9b",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "Harbin",
+      "ItemInstanceId": "local-unlocked-7a047c39a209056dbd1f",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "Harpoon",
+      "ItemInstanceId": "local-unlocked-58d9fe00d99c28fb9e32",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "Harrier",
+      "ItemInstanceId": "local-unlocked-de2987b1e9b20ae3c7a0",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "HelicopterLAU3",
+      "ItemInstanceId": "local-unlocked-8180261e1ae93c100d2f",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "HelicopterMark50",
+      "ItemInstanceId": "local-unlocked-e7ecb7e1a4e622aabe10",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "HellFire",
+      "ItemInstanceId": "local-unlocked-d3ebfdd158a02a2b1800",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "HitroleG",
+      "ItemInstanceId": "local-unlocked-1a3e3bf33aa8542008ab",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "Invictus",
+      "ItemInstanceId": "local-unlocked-5085618aa12577522bdc",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "J10",
+      "ItemInstanceId": "local-unlocked-0e766e1a0641c16a4a81",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "J15",
+      "ItemInstanceId": "local-unlocked-a9952851fd87ac00bf44",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "J15Missiles",
+      "ItemInstanceId": "local-unlocked-f275920fb5057f4f9558",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "K13",
+      "ItemInstanceId": "local-unlocked-8d970ac87b79b6354065",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "KA27",
+      "ItemInstanceId": "local-unlocked-32205b6513fca6ec0a30",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "KA52",
+      "ItemInstanceId": "local-unlocked-cf27571f61b814cea72b",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "KA58",
+      "ItemInstanceId": "local-unlocked-a149f0cfc7cf4715dcf8",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "KA582A42",
+      "ItemInstanceId": "local-unlocked-06fb790619fa21cef7a5",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "KAB1500",
+      "ItemInstanceId": "local-unlocked-f7d0b0232fe2fe654f81",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "KAB500",
+      "ItemInstanceId": "local-unlocked-1793b71ae8ca241d2958",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "Kalibr",
+      "ItemInstanceId": "local-unlocked-bbf5ec6691e28d0f06f1",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "Kashtan",
+      "ItemInstanceId": "local-unlocked-32beafbf8440cd5429ad",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "KashtanM",
+      "ItemInstanceId": "local-unlocked-23fe5abc84e623534e9e",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "Koalitsiya",
+      "ItemInstanceId": "local-unlocked-5a575160dd8c2d09cd32",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "M197",
+      "ItemInstanceId": "local-unlocked-f59570c175e1bf033f01",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "M230",
+      "ItemInstanceId": "local-unlocked-9a95da95e08c0fa6ef6e",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "M242",
+      "ItemInstanceId": "local-unlocked-c28549a3b2b0feb50319",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "MIG29",
+      "ItemInstanceId": "local-unlocked-e41685e58e019c3fae7b",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "MK208",
+      "ItemInstanceId": "local-unlocked-1978823285fa3f51d21a",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "MK46",
+      "ItemInstanceId": "local-unlocked-347aedb781d71868ff42",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "MK82",
+      "ItemInstanceId": "local-unlocked-95a88b2607fca9d702cc",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "MQ9",
+      "ItemInstanceId": "local-unlocked-1a8368e487b7aa2d97a0",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "Mark45Mod4",
+      "ItemInstanceId": "local-unlocked-25907b6b6c8795365690",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "Mark50",
+      "ItemInstanceId": "local-unlocked-46267e2777959fe90058",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "Moskit",
+      "ItemInstanceId": "local-unlocked-1a7d2123e53257a9b2ad",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "OSAM",
+      "ItemInstanceId": "local-unlocked-739cb8e8215a387c9ad1",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "OTOMelara",
+      "ItemInstanceId": "local-unlocked-4734953e8a06c97f98c5",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "OerlikonKCB",
+      "ItemInstanceId": "local-unlocked-9643943f2e0e914af484",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "OerlikonMillenium",
+      "ItemInstanceId": "local-unlocked-e2104b2e922ad2933061",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "Onix",
+      "ItemInstanceId": "local-unlocked-f87fa4647a9fda4b3da2",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "OnixCluster",
+      "ItemInstanceId": "local-unlocked-788f23790104d017d6d2",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "Osprey",
+      "ItemInstanceId": "local-unlocked-64054ebb4fdd095d81a1",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "P700Granit",
+      "ItemInstanceId": "local-unlocked-cb4c5e3cd4e9e03822d4",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "PL8",
+      "ItemInstanceId": "local-unlocked-b79820e1d8bbbc6869e9",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "PLAB100",
+      "ItemInstanceId": "local-unlocked-c72c872fa88acc97563e",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "PTUR",
+      "ItemInstanceId": "local-unlocked-6066ea4f5a7703972707",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "R77",
+      "ItemInstanceId": "local-unlocked-89cf89f986952efcddd3",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "RAH66",
+      "ItemInstanceId": "local-unlocked-b6f82b7cf16bfa60a3f3",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "RBU1000",
+      "ItemInstanceId": "local-unlocked-664eb7c919ab822a025c",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "RBU12000",
+      "ItemInstanceId": "local-unlocked-e232ab9356b0b0f7f4e1",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "RBU6000",
+      "ItemInstanceId": "local-unlocked-662a854a946ee05efb66",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "RGM184",
+      "ItemInstanceId": "local-unlocked-232374b69ee486689938",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "RIM116",
+      "ItemInstanceId": "local-unlocked-cd6b30e25f4a7a4d6755",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "RIM161",
+      "ItemInstanceId": "local-unlocked-3efb93fae9605b0599ce",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "RIM7",
+      "ItemInstanceId": "local-unlocked-b184ca67fe4b2cc9d95f",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "RUM139",
+      "ItemInstanceId": "local-unlocked-fae60f95049ebce797c7",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "RUR5ASROC",
+      "ItemInstanceId": "local-unlocked-8e2ea4da64f1e02c700b",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "RUR5BSROC",
+      "ItemInstanceId": "local-unlocked-47dee0fc2ec09716cca8",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "Railgun",
+      "ItemInstanceId": "local-unlocked-a47cb4967170c9ed80e1",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "S97Raider",
+      "ItemInstanceId": "local-unlocked-16886c5fae950c37cb44",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "SPEAR3",
+      "ItemInstanceId": "local-unlocked-a92c856a0638c91bc566",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "SU34",
+      "ItemInstanceId": "local-unlocked-5b0d84999b75d262aa97",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "SU57A",
+      "ItemInstanceId": "local-unlocked-f097a6d9be85227a42cd",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "SU57B",
+      "ItemInstanceId": "local-unlocked-ff30498290c7b3de6852",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "SeaRAM",
+      "ItemInstanceId": "local-unlocked-b1ce323c688203279e0d",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "Shkval",
+      "ItemInstanceId": "local-unlocked-9b5f4ae8ec378cdcc458",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "TA5356",
+      "ItemInstanceId": "local-unlocked-31722f5fdde6083d917b",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "TomahawkNuke",
+      "ItemInstanceId": "local-unlocked-82c77542902c1e7ca42c",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "Type1130",
+      "ItemInstanceId": "local-unlocked-91ed5a7bc6f9852d5caf",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "Type210",
+      "ItemInstanceId": "local-unlocked-3832809539e301e5e87a",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "Type730",
+      "ItemInstanceId": "local-unlocked-2186d19888db9122b655",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "Uragan",
+      "ItemInstanceId": "local-unlocked-04c68a6457bd950a5ae9",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "Vulcan",
+      "ItemInstanceId": "local-unlocked-31664dec712c08368ca6",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "X35",
+      "ItemInstanceId": "local-unlocked-53a45372ed62ea9830a2",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "X47B",
+      "ItemInstanceId": "local-unlocked-a4cc87df3f9da566e0ea",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "XM301",
+      "ItemInstanceId": "local-unlocked-bd87d72aa6cbdbd30ae7",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "YJ18",
+      "ItemInstanceId": "local-unlocked-870e4d28ba7c074edd4a",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "Yamato127mm",
+      "ItemInstanceId": "local-unlocked-37cecc4119dd8c535b56",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "Yamato13mm",
+      "ItemInstanceId": "local-unlocked-fc587ec1661712fa7b68",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "Yamato155mm",
+      "ItemInstanceId": "local-unlocked-cc6943973876919cad3a",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "Yamato460mm",
+      "ItemInstanceId": "local-unlocked-61e6d57dc4841d12e771",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "Yamato52mm",
+      "ItemInstanceId": "local-unlocked-ee680b2792f386f3b3c8",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "YamatoAA27mm",
+      "ItemInstanceId": "local-unlocked-1c2c43363e9e3e0551a0",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "YamatoAircraft",
+      "ItemInstanceId": "local-unlocked-66fe8bb423303934a5ea",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "Z10",
+      "ItemInstanceId": "local-unlocked-44239693bc08e71e9f24",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "Z19",
+      "ItemInstanceId": "local-unlocked-fabe003a5ad4564391ed",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "Z19M197",
+      "ItemInstanceId": "local-unlocked-ffe4a46fe73284e3c4e5",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "Zircon",
+      "ItemInstanceId": "local-unlocked-4738d419e5aa388e2f91",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "AdmiralGrigorovich",
+      "ItemInstanceId": "local-fleet-82066211c3db4929e1f05a4a",
+      "ItemClass": "Ship",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0"
+      }
+    },
+    {
+      "ItemId": "Onix",
+      "ItemInstanceId": "local-fleet-9f00a435aa3d79c1901434a1",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-82066211c3db4929e1f05a4a",
+        "EquippedSlot": "0",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "A190",
+      "ItemInstanceId": "local-fleet-f97369294fe7f476659916ee",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-82066211c3db4929e1f05a4a",
+        "EquippedSlot": "1",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "RBU1000",
+      "ItemInstanceId": "local-fleet-668e09d1dbc26150bfef047a",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-82066211c3db4929e1f05a4a",
+        "EquippedSlot": "2",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "AK6302",
+      "ItemInstanceId": "local-fleet-362af9ff3a26826eb126b2d5",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-82066211c3db4929e1f05a4a",
+        "EquippedSlot": "3",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "KA27",
+      "ItemInstanceId": "local-fleet-230fdcf181ad6d0cdc689164",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-82066211c3db4929e1f05a4a",
+        "EquippedSlot": "4",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "AdmiralKuznetzov",
+      "ItemInstanceId": "local-fleet-a5ae5c4236a5f6500d2d8d5d",
+      "ItemClass": "Ship",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0"
+      }
+    },
+    {
+      "ItemId": "Onix",
+      "ItemInstanceId": "local-fleet-7c756bc2c999a9c9cce921c7",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-a5ae5c4236a5f6500d2d8d5d",
+        "EquippedSlot": "0",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "RBU6000",
+      "ItemInstanceId": "local-fleet-81775d45c74e5b27ad383e12",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-a5ae5c4236a5f6500d2d8d5d",
+        "EquippedSlot": "1",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "SU34",
+      "ItemInstanceId": "local-fleet-c8f5258ce8c418262710569f",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-a5ae5c4236a5f6500d2d8d5d",
+        "EquippedSlot": "2",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "MIG29",
+      "ItemInstanceId": "local-fleet-fa137b16a36511e868c7d8fc",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-a5ae5c4236a5f6500d2d8d5d",
+        "EquippedSlot": "3",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "KA52",
+      "ItemInstanceId": "local-fleet-1db87d9dc02f4d9cfbc235f2",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-a5ae5c4236a5f6500d2d8d5d",
+        "EquippedSlot": "4",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "Kashtan",
+      "ItemInstanceId": "local-fleet-4024daf97a11ab8a6a146644",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-a5ae5c4236a5f6500d2d8d5d",
+        "EquippedSlot": "5",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "AdmiralNahimov",
+      "ItemInstanceId": "local-fleet-8d6d15edae9c4ac7768c8184",
+      "ItemClass": "Ship",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0"
+      }
+    },
+    {
+      "ItemId": "P700Granit",
+      "ItemInstanceId": "local-fleet-be7eef1baf3516cb5b9ba02d",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-8d6d15edae9c4ac7768c8184",
+        "EquippedSlot": "0",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "X35",
+      "ItemInstanceId": "local-fleet-82c6b3ead54c6ed763459796",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-8d6d15edae9c4ac7768c8184",
+        "EquippedSlot": "1",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "AK130",
+      "ItemInstanceId": "local-fleet-1ca4d29dcdaffaa3321475a6",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-8d6d15edae9c4ac7768c8184",
+        "EquippedSlot": "2",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "RBU12000",
+      "ItemInstanceId": "local-fleet-e75f1ee2f1134023144b4565",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-8d6d15edae9c4ac7768c8184",
+        "EquippedSlot": "3",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "KashtanM",
+      "ItemInstanceId": "local-fleet-3ae2a1421711214c24b57973",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-8d6d15edae9c4ac7768c8184",
+        "EquippedSlot": "4",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "KashtanM",
+      "ItemInstanceId": "local-fleet-c3b697b0ba47f855bb44d0f6",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-8d6d15edae9c4ac7768c8184",
+        "EquippedSlot": "5",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "KA58",
+      "ItemInstanceId": "local-fleet-378fde8d9a37d50992a6c09c",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-8d6d15edae9c4ac7768c8184",
+        "EquippedSlot": "6",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "AdmiralPanteleev",
+      "ItemInstanceId": "local-fleet-3e65f6254f54d064e06194ea",
+      "ItemClass": "Ship",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0"
+      }
+    },
+    {
+      "ItemId": "Moskit",
+      "ItemInstanceId": "local-fleet-46704dc1127ddb26afdc3b18",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-3e65f6254f54d064e06194ea",
+        "EquippedSlot": "0",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "AK100",
+      "ItemInstanceId": "local-fleet-b4d6c475b3816d5fa03b753e",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-3e65f6254f54d064e06194ea",
+        "EquippedSlot": "1",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "RBU6000",
+      "ItemInstanceId": "local-fleet-9c9ab71f02fd792ddcb31d69",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-3e65f6254f54d064e06194ea",
+        "EquippedSlot": "2",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "TA5356",
+      "ItemInstanceId": "local-fleet-85776ebc985bc9fc6219f9ea",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-3e65f6254f54d064e06194ea",
+        "EquippedSlot": "3",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "Kashtan",
+      "ItemInstanceId": "local-fleet-0ee8a75c56898c4dd2813776",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-3e65f6254f54d064e06194ea",
+        "EquippedSlot": "4",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "KA52",
+      "ItemInstanceId": "local-fleet-4a30f2ed1e4044d035ee7164",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-3e65f6254f54d064e06194ea",
+        "EquippedSlot": "5",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "AdmiralUshakov",
+      "ItemInstanceId": "local-fleet-fb052e82e3bf90a8873ef2d2",
+      "ItemClass": "Ship",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0"
+      }
+    },
+    {
+      "ItemId": "X35",
+      "ItemInstanceId": "local-fleet-545290e0c791fffbfde93336",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-fb052e82e3bf90a8873ef2d2",
+        "EquippedSlot": "0",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "AK130Buckshot",
+      "ItemInstanceId": "local-fleet-24727e4d0dee51bb8860e7dd",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-fb052e82e3bf90a8873ef2d2",
+        "EquippedSlot": "1",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "RBU6000",
+      "ItemInstanceId": "local-fleet-73edc787d96e2446d34f56ee",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-fb052e82e3bf90a8873ef2d2",
+        "EquippedSlot": "2",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "TA5356",
+      "ItemInstanceId": "local-fleet-5df1eaaeee05e8c64cde5331",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-fb052e82e3bf90a8873ef2d2",
+        "EquippedSlot": "3",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "KashtanM",
+      "ItemInstanceId": "local-fleet-0f659e456aeb795c28f63c04",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-fb052e82e3bf90a8873ef2d2",
+        "EquippedSlot": "4",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "Uragan",
+      "ItemInstanceId": "local-fleet-74abafdede3ea78040465eb2",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-fb052e82e3bf90a8873ef2d2",
+        "EquippedSlot": "5",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "KA58",
+      "ItemInstanceId": "local-fleet-ddfc33907df6fcd3efc4fa9e",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-fb052e82e3bf90a8873ef2d2",
+        "EquippedSlot": "6",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "Ashigara",
+      "ItemInstanceId": "local-fleet-289f31e99c5262891d626277",
+      "ItemClass": "Ship",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0"
+      }
+    },
+    {
+      "ItemId": "EMPMissile",
+      "ItemInstanceId": "local-fleet-b0c11c59a01c66e8d6df3532",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-289f31e99c5262891d626277",
+        "EquippedSlot": "0",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "RUM139",
+      "ItemInstanceId": "local-fleet-c891dad28cdb5cafcde8089a",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-289f31e99c5262891d626277",
+        "EquippedSlot": "1",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "RIM161",
+      "ItemInstanceId": "local-fleet-59de896e912b6d605cd29828",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-289f31e99c5262891d626277",
+        "EquippedSlot": "2",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "Mark45Mod4",
+      "ItemInstanceId": "local-fleet-0da3904d6ff843568f0dca71",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-289f31e99c5262891d626277",
+        "EquippedSlot": "3",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "Mark50",
+      "ItemInstanceId": "local-fleet-df405203d6f7ad81c1b781fb",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-289f31e99c5262891d626277",
+        "EquippedSlot": "4",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "SeaRAM",
+      "ItemInstanceId": "local-fleet-84aaf3f44db55f1ae221cff6",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-289f31e99c5262891d626277",
+        "EquippedSlot": "5",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "RAH66",
+      "ItemInstanceId": "local-fleet-44bd8bebfc0f71d134d09340",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-289f31e99c5262891d626277",
+        "EquippedSlot": "6",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "Barrakuda",
+      "ItemInstanceId": "local-fleet-70db97dc5f27212d3d80a8da",
+      "ItemClass": "Ship",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0"
+      }
+    },
+    {
+      "ItemId": "Shkval",
+      "ItemInstanceId": "local-fleet-c951f8b949b89a8b52a745c6",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-70db97dc5f27212d3d80a8da",
+        "EquippedSlot": "0",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "TA5356",
+      "ItemInstanceId": "local-fleet-6beaf2e0844a942c008c7ec9",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-70db97dc5f27212d3d80a8da",
+        "EquippedSlot": "1",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "CaioDuilio",
+      "ItemInstanceId": "local-fleet-ac09b15740aeec9d158427e0",
+      "ItemClass": "Ship",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0"
+      }
+    },
+    {
+      "ItemId": "Tomahawk",
+      "ItemInstanceId": "local-fleet-7a18ce5cb7daf03da8477f18",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-ac09b15740aeec9d158427e0",
+        "EquippedSlot": "0",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "OTOMelara",
+      "ItemInstanceId": "local-fleet-43d9c527625d584baa103851",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-ac09b15740aeec9d158427e0",
+        "EquippedSlot": "1",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "Mark50",
+      "ItemInstanceId": "local-fleet-b621d16097971b8ac7654642",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-ac09b15740aeec9d158427e0",
+        "EquippedSlot": "2",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "OerlikonKCB",
+      "ItemInstanceId": "local-fleet-6beae318dff4fdb3f0455894",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-ac09b15740aeec9d158427e0",
+        "EquippedSlot": "3",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "AH64",
+      "ItemInstanceId": "local-fleet-1f1e0d31811b67fe3ccaf19e",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-ac09b15740aeec9d158427e0",
+        "EquippedSlot": "4",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "Cavour",
+      "ItemInstanceId": "local-fleet-4880bbd2bcd3ed44bdf38e9c",
+      "ItemClass": "Ship",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0"
+      }
+    },
+    {
+      "ItemId": "Tomahawk",
+      "ItemInstanceId": "local-fleet-280b7a832b65470a47a6a039",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-4880bbd2bcd3ed44bdf38e9c",
+        "EquippedSlot": "0",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "OTOMelara",
+      "ItemInstanceId": "local-fleet-6459a164494cb947a0da0ff1",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-4880bbd2bcd3ed44bdf38e9c",
+        "EquippedSlot": "1",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "Harrier",
+      "ItemInstanceId": "local-fleet-acad6f79d0b6cc986a83222e",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-4880bbd2bcd3ed44bdf38e9c",
+        "EquippedSlot": "2",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "F18",
+      "ItemInstanceId": "local-fleet-85169715b426355a87d55132",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-4880bbd2bcd3ed44bdf38e9c",
+        "EquippedSlot": "3",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "Invictus",
+      "ItemInstanceId": "local-fleet-d429753f720e8c56444ee762",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-4880bbd2bcd3ed44bdf38e9c",
+        "EquippedSlot": "4",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "OerlikonKCB",
+      "ItemInstanceId": "local-fleet-8936703e3000472da55c3a93",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-4880bbd2bcd3ed44bdf38e9c",
+        "EquippedSlot": "5",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "HitroleG",
+      "ItemInstanceId": "local-fleet-4fc5d7c425cc6c2b9392ff92",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-4880bbd2bcd3ed44bdf38e9c",
+        "EquippedSlot": "6",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "Chennai",
+      "ItemInstanceId": "local-fleet-168b1da2b32c5ae79cf2774d",
+      "ItemClass": "Ship",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0"
+      }
+    },
+    {
+      "ItemId": "Onix",
+      "ItemInstanceId": "local-fleet-42f43aee3ac3be3cda7be80e",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-168b1da2b32c5ae79cf2774d",
+        "EquippedSlot": "0",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "Mark50",
+      "ItemInstanceId": "local-fleet-c69a7bca158c1d77bff5e22a",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-168b1da2b32c5ae79cf2774d",
+        "EquippedSlot": "1",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "OTOMelara",
+      "ItemInstanceId": "local-fleet-160cb8020f879a0fd0cca2d5",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-168b1da2b32c5ae79cf2774d",
+        "EquippedSlot": "2",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "RBU6000",
+      "ItemInstanceId": "local-fleet-9288f6644f3445d1719b6ad1",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-168b1da2b32c5ae79cf2774d",
+        "EquippedSlot": "3",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "AK6302",
+      "ItemInstanceId": "local-fleet-ee7688478eba7c6bd24effc1",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-168b1da2b32c5ae79cf2774d",
+        "EquippedSlot": "4",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "AH64",
+      "ItemInstanceId": "local-fleet-626a453334ddf0b9ac7854e5",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-168b1da2b32c5ae79cf2774d",
+        "EquippedSlot": "5",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "DmitryDonskoy",
+      "ItemInstanceId": "local-fleet-85429bab2b29aaabbdf64905",
+      "ItemClass": "Ship",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0"
+      }
+    },
+    {
+      "ItemId": "X35",
+      "ItemInstanceId": "local-fleet-24c7d4eaa87583b07cc57317",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-85429bab2b29aaabbdf64905",
+        "EquippedSlot": "0",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "X35",
+      "ItemInstanceId": "local-fleet-938323fcab1145adf17300b1",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-85429bab2b29aaabbdf64905",
+        "EquippedSlot": "1",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "X35",
+      "ItemInstanceId": "local-fleet-d465327e02678de570c12d9b",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-85429bab2b29aaabbdf64905",
+        "EquippedSlot": "2",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "X35",
+      "ItemInstanceId": "local-fleet-94ce9d06e55dd88566233428",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-85429bab2b29aaabbdf64905",
+        "EquippedSlot": "3",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "Shkval",
+      "ItemInstanceId": "local-fleet-a2a7dab86616737b25f8f42d",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-85429bab2b29aaabbdf64905",
+        "EquippedSlot": "4",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "Duncan",
+      "ItemInstanceId": "local-fleet-0db51de4589f018bae4f65c9",
+      "ItemClass": "Ship",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0"
+      }
+    },
+    {
+      "ItemId": "Tomahawk",
+      "ItemInstanceId": "local-fleet-761f9b7d9b82ed3fa7ae3578",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-0db51de4589f018bae4f65c9",
+        "EquippedSlot": "0",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "Harpoon",
+      "ItemInstanceId": "local-fleet-089a73ece053ca7f957b5cd3",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-0db51de4589f018bae4f65c9",
+        "EquippedSlot": "1",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "Mark45",
+      "ItemInstanceId": "local-fleet-756ef7797ae6509f57b2df5a",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-0db51de4589f018bae4f65c9",
+        "EquippedSlot": "2",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "OerlikonKCB",
+      "ItemInstanceId": "local-fleet-aae762412777b8c4706fc5e6",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-0db51de4589f018bae4f65c9",
+        "EquippedSlot": "3",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "Phalax",
+      "ItemInstanceId": "local-fleet-0af693c2add15318ada5822a",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-0db51de4589f018bae4f65c9",
+        "EquippedSlot": "4",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "AH64",
+      "ItemInstanceId": "local-fleet-a809ed5cb4a6bb8bb67e0994",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-0db51de4589f018bae4f65c9",
+        "EquippedSlot": "5",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "FortWorth",
+      "ItemInstanceId": "local-fleet-c1ca78fdba6ed02bfb392606",
+      "ItemClass": "Ship",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0"
+      }
+    },
+    {
+      "ItemId": "Harpoon",
+      "ItemInstanceId": "local-fleet-d44ac04ff7a4b374a060014d",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-c1ca78fdba6ed02bfb392606",
+        "EquippedSlot": "0",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "Bofos57",
+      "ItemInstanceId": "local-fleet-346150782145278277db417f",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-c1ca78fdba6ed02bfb392606",
+        "EquippedSlot": "1",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "M242",
+      "ItemInstanceId": "local-fleet-003f28e5326a991218b7cd84",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-c1ca78fdba6ed02bfb392606",
+        "EquippedSlot": "2",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "BlackHawk",
+      "ItemInstanceId": "local-fleet-a909ca64d552b7a55c91048f",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-c1ca78fdba6ed02bfb392606",
+        "EquippedSlot": "3",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "GeraldFord",
+      "ItemInstanceId": "local-fleet-649dd45e9141c4c1751c3897",
+      "ItemClass": "Ship",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0"
+      }
+    },
+    {
+      "ItemId": "F35",
+      "ItemInstanceId": "local-fleet-deed88fffd2582425970cbf7",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-649dd45e9141c4c1751c3897",
+        "EquippedSlot": "0",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "F22",
+      "ItemInstanceId": "local-fleet-edd55aa296e4c4b3c4cd5b82",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-649dd45e9141c4c1751c3897",
+        "EquippedSlot": "1",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "X47B",
+      "ItemInstanceId": "local-fleet-27350c140ebca854673b985e",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-649dd45e9141c4c1751c3897",
+        "EquippedSlot": "2",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "RAH66",
+      "ItemInstanceId": "local-fleet-b5b6ae55b4bb8c12d6b5382f",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-649dd45e9141c4c1751c3897",
+        "EquippedSlot": "3",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "MK19",
+      "ItemInstanceId": "local-fleet-35b68b84dadea2f0478dae44",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-649dd45e9141c4c1751c3897",
+        "EquippedSlot": "4",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "SeaRAM",
+      "ItemInstanceId": "local-fleet-c27bde0e7b680b4ecb1cdac4",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-649dd45e9141c4c1751c3897",
+        "EquippedSlot": "5",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "RIM7",
+      "ItemInstanceId": "local-fleet-0766b74625d55df173923cc0",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-649dd45e9141c4c1751c3897",
+        "EquippedSlot": "6",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "GradSviyajinsk",
+      "ItemInstanceId": "local-fleet-7504fc9af7c01ebd5b96a257",
+      "ItemClass": "Ship",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0"
+      }
+    },
+    {
+      "ItemId": "Onix",
+      "ItemInstanceId": "local-fleet-44d89354df8428acf2690ed8",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-7504fc9af7c01ebd5b96a257",
+        "EquippedSlot": "0",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "A190",
+      "ItemInstanceId": "local-fleet-780e7c0869afded069688336",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-7504fc9af7c01ebd5b96a257",
+        "EquippedSlot": "1",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "AK6302",
+      "ItemInstanceId": "local-fleet-f4619ddb6ac9251017977a0f",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-7504fc9af7c01ebd5b96a257",
+        "EquippedSlot": "2",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "Gibka",
+      "ItemInstanceId": "local-fleet-e1d75c8718c07c12db75ba7b",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-7504fc9af7c01ebd5b96a257",
+        "EquippedSlot": "3",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "Gravely",
+      "ItemInstanceId": "local-fleet-b7cfabd3ffade718f6c34c3c",
+      "ItemClass": "Ship",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0"
+      }
+    },
+    {
+      "ItemId": "Tomahawk",
+      "ItemInstanceId": "local-fleet-57f07407ae171c27f58f15d0",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-b7cfabd3ffade718f6c34c3c",
+        "EquippedSlot": "0",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "Mark45",
+      "ItemInstanceId": "local-fleet-c9907ca862213d24d2d1571f",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-b7cfabd3ffade718f6c34c3c",
+        "EquippedSlot": "1",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "RUR5ASROC",
+      "ItemInstanceId": "local-fleet-77b2d5506b59a850929310f4",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-b7cfabd3ffade718f6c34c3c",
+        "EquippedSlot": "2",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "MK19",
+      "ItemInstanceId": "local-fleet-13c75617f5394fad57ddd0ff",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-b7cfabd3ffade718f6c34c3c",
+        "EquippedSlot": "3",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "RIM116",
+      "ItemInstanceId": "local-fleet-26091b95f4b1ee0b99ac9a20",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-b7cfabd3ffade718f6c34c3c",
+        "EquippedSlot": "4",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "Phalax",
+      "ItemInstanceId": "local-fleet-1f02be638949da2bd99972c4",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-b7cfabd3ffade718f6c34c3c",
+        "EquippedSlot": "5",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "S97Raider",
+      "ItemInstanceId": "local-fleet-b6cd12c8b21ad1531c6251a4",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-b7cfabd3ffade718f6c34c3c",
+        "EquippedSlot": "6",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "Hurricane",
+      "ItemInstanceId": "local-fleet-f84dd8d243482c8fc400f22c",
+      "ItemClass": "Ship",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0"
+      }
+    },
+    {
+      "ItemId": "MK208",
+      "ItemInstanceId": "local-fleet-30b8e76042a30c184b5bfea7",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-f84dd8d243482c8fc400f22c",
+        "EquippedSlot": "0",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "M242",
+      "ItemInstanceId": "local-fleet-1d73b95ccf87210596e7d2d3",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-f84dd8d243482c8fc400f22c",
+        "EquippedSlot": "1",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "IndependenceLC2",
+      "ItemInstanceId": "local-fleet-d68059d2b86cbafd5fac1c06",
+      "ItemClass": "Ship",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0"
+      }
+    },
+    {
+      "ItemId": "Tomahawk",
+      "ItemInstanceId": "local-fleet-26a2f926d21a95d9dee13c32",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-d68059d2b86cbafd5fac1c06",
+        "EquippedSlot": "0",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "Mark50",
+      "ItemInstanceId": "local-fleet-345f16547afb4a21a2ff8fd5",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-d68059d2b86cbafd5fac1c06",
+        "EquippedSlot": "1",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "Mark45",
+      "ItemInstanceId": "local-fleet-d76af38232977c4f08586868",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-d68059d2b86cbafd5fac1c06",
+        "EquippedSlot": "2",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "RIM116",
+      "ItemInstanceId": "local-fleet-4fc52ff192b254230bc23559",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-d68059d2b86cbafd5fac1c06",
+        "EquippedSlot": "3",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "AH64",
+      "ItemInstanceId": "local-fleet-8f2b0ef51b8135c2ea2bbe4d",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-d68059d2b86cbafd5fac1c06",
+        "EquippedSlot": "4",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "KDDX",
+      "ItemInstanceId": "local-fleet-49b40713730f38d1a0539027",
+      "ItemClass": "Ship",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0"
+      }
+    },
+    {
+      "ItemId": "Tomahawk",
+      "ItemInstanceId": "local-fleet-be21fab6131fb0206a833e34",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-49b40713730f38d1a0539027",
+        "EquippedSlot": "0",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "Mark50",
+      "ItemInstanceId": "local-fleet-a9f61a679a606504d29180ab",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-49b40713730f38d1a0539027",
+        "EquippedSlot": "1",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "Mark45",
+      "ItemInstanceId": "local-fleet-2108bb7e62fdde39535802a0",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-49b40713730f38d1a0539027",
+        "EquippedSlot": "2",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "RIM116",
+      "ItemInstanceId": "local-fleet-ba87c47859ae85755bae2816",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-49b40713730f38d1a0539027",
+        "EquippedSlot": "3",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "AH64",
+      "ItemInstanceId": "local-fleet-3adcab08f09a781f610907df",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-49b40713730f38d1a0539027",
+        "EquippedSlot": "4",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "Kurama",
+      "ItemInstanceId": "local-fleet-2cabcf87ffa2857deb96bb90",
+      "ItemClass": "Ship",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0"
+      }
+    },
+    {
+      "ItemId": "Mark45",
+      "ItemInstanceId": "local-fleet-2a2ed93f1922331e0d88ecec",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-2cabcf87ffa2857deb96bb90",
+        "EquippedSlot": "0",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "RUR5ASROC",
+      "ItemInstanceId": "local-fleet-07114a0734f8082bc25e6e06",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-2cabcf87ffa2857deb96bb90",
+        "EquippedSlot": "1",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "Mark50",
+      "ItemInstanceId": "local-fleet-61c3c3102533fa5df86c5311",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-2cabcf87ffa2857deb96bb90",
+        "EquippedSlot": "2",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "Phalax",
+      "ItemInstanceId": "local-fleet-03c60f1ff45e31dd4d3e6cfc",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-2cabcf87ffa2857deb96bb90",
+        "EquippedSlot": "3",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "RIM116",
+      "ItemInstanceId": "local-fleet-26324e831de5a6181bfb3e8e",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-2cabcf87ffa2857deb96bb90",
+        "EquippedSlot": "4",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "AH64",
+      "ItemInstanceId": "local-fleet-a8756b0ab249edb291568433",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-2cabcf87ffa2857deb96bb90",
+        "EquippedSlot": "5",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "Kursk",
+      "ItemInstanceId": "local-fleet-bb3236d0836b8e03a65141d2",
+      "ItemClass": "Ship",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0"
+      }
+    },
+    {
+      "ItemId": "Onix",
+      "ItemInstanceId": "local-fleet-0838739b8e06dc7ad7eacfc1",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-bb3236d0836b8e03a65141d2",
+        "EquippedSlot": "0",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "Shkval",
+      "ItemInstanceId": "local-fleet-5c7245a30ff9a2c36036dd9e",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-bb3236d0836b8e03a65141d2",
+        "EquippedSlot": "1",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "TA5356",
+      "ItemInstanceId": "local-fleet-be6b1060cd223172f0ae42f8",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-bb3236d0836b8e03a65141d2",
+        "EquippedSlot": "2",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "Loon",
+      "ItemInstanceId": "local-fleet-68048aba4927a6723920afd8",
+      "ItemClass": "Ship",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0"
+      }
+    },
+    {
+      "ItemId": "Moskit",
+      "ItemInstanceId": "local-fleet-d05a57aab6ee3003ab645e93",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-68048aba4927a6723920afd8",
+        "EquippedSlot": "0",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "Moskit",
+      "ItemInstanceId": "local-fleet-aa2b039c1df8839acb2b60c6",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-68048aba4927a6723920afd8",
+        "EquippedSlot": "1",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "Moskit",
+      "ItemInstanceId": "local-fleet-62dccf0a0a6f52bb53ab45ec",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-68048aba4927a6723920afd8",
+        "EquippedSlot": "2",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "9K502",
+      "ItemInstanceId": "local-fleet-ef58739a723b6f08f89b6a07",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-68048aba4927a6723920afd8",
+        "EquippedSlot": "3",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "Nemesis",
+      "ItemInstanceId": "local-fleet-861a3d26c5f5f09e45cac5c1",
+      "ItemClass": "Ship",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0"
+      }
+    },
+    {
+      "ItemId": "EMRG",
+      "ItemInstanceId": "local-fleet-01265c55337670a0585b97e5",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-861a3d26c5f5f09e45cac5c1",
+        "EquippedSlot": "0",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "RUR5BSROC",
+      "ItemInstanceId": "local-fleet-24503f9a5a5d27400adff382",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-861a3d26c5f5f09e45cac5c1",
+        "EquippedSlot": "1",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "F37",
+      "ItemInstanceId": "local-fleet-44114d29f7c729a7437eff9d",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-861a3d26c5f5f09e45cac5c1",
+        "EquippedSlot": "2",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "F22",
+      "ItemInstanceId": "local-fleet-8c0ad752861a5c5a6214680e",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-861a3d26c5f5f09e45cac5c1",
+        "EquippedSlot": "3",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "RAH66",
+      "ItemInstanceId": "local-fleet-ed0cbd876efc3d5005e0e539",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-861a3d26c5f5f09e45cac5c1",
+        "EquippedSlot": "4",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "OerlikonMillenium",
+      "ItemInstanceId": "local-fleet-f3c8fe89aa43b2899625111e",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-861a3d26c5f5f09e45cac5c1",
+        "EquippedSlot": "5",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "OerlikonKCB",
+      "ItemInstanceId": "local-fleet-3875911185f128fc950d45d7",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-861a3d26c5f5f09e45cac5c1",
+        "EquippedSlot": "6",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "SeaRAM",
+      "ItemInstanceId": "local-fleet-ce7d2b27571dc243d37b6379",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-861a3d26c5f5f09e45cac5c1",
+        "EquippedSlot": "7",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "RIM7",
+      "ItemInstanceId": "local-fleet-8dfcda22918fa4e6b2b1cc11",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-861a3d26c5f5f09e45cac5c1",
+        "EquippedSlot": "8",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "Nimitz",
+      "ItemInstanceId": "local-fleet-3ae4e585948a04a81e3a93b4",
+      "ItemClass": "Ship",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0"
+      }
+    },
+    {
+      "ItemId": "F15",
+      "ItemInstanceId": "local-fleet-53999c175d7d23b794a07a49",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-3ae4e585948a04a81e3a93b4",
+        "EquippedSlot": "0",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "F18",
+      "ItemInstanceId": "local-fleet-f5f3f7de70ddaf5e4f073f69",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-3ae4e585948a04a81e3a93b4",
+        "EquippedSlot": "1",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "Osprey",
+      "ItemInstanceId": "local-fleet-2e9729f0ba68037d8eed4895",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-3ae4e585948a04a81e3a93b4",
+        "EquippedSlot": "2",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "MK19",
+      "ItemInstanceId": "local-fleet-b5fb975d4eea39184cfeeafe",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-3ae4e585948a04a81e3a93b4",
+        "EquippedSlot": "3",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "Phalax",
+      "ItemInstanceId": "local-fleet-ce0bbf955b4c4eabca8a8a86",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-3ae4e585948a04a81e3a93b4",
+        "EquippedSlot": "4",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "RIM116",
+      "ItemInstanceId": "local-fleet-3aaa6b4f6340047e4f0f4a3a",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-3ae4e585948a04a81e3a93b4",
+        "EquippedSlot": "5",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "PortRoyal",
+      "ItemInstanceId": "local-fleet-698dc9d9421c5f2ddede8b9c",
+      "ItemClass": "Ship",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0"
+      }
+    },
+    {
+      "ItemId": "EMPMissile",
+      "ItemInstanceId": "local-fleet-ce3282210c79f21806720823",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-698dc9d9421c5f2ddede8b9c",
+        "EquippedSlot": "0",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "RUM139",
+      "ItemInstanceId": "local-fleet-85e24fbde92e2fdd9cbce5e2",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-698dc9d9421c5f2ddede8b9c",
+        "EquippedSlot": "1",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "RIM161",
+      "ItemInstanceId": "local-fleet-7c5bf93ee28b2c669bde461c",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-698dc9d9421c5f2ddede8b9c",
+        "EquippedSlot": "2",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "Mark45Mod4",
+      "ItemInstanceId": "local-fleet-02433ecf054268b916a1d881",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-698dc9d9421c5f2ddede8b9c",
+        "EquippedSlot": "3",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "Phalax",
+      "ItemInstanceId": "local-fleet-d55a8830d290290825bd6526",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-698dc9d9421c5f2ddede8b9c",
+        "EquippedSlot": "4",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "SeaRAM",
+      "ItemInstanceId": "local-fleet-de93b85f76e0a5396bcdae47",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-698dc9d9421c5f2ddede8b9c",
+        "EquippedSlot": "5",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "RAH66",
+      "ItemInstanceId": "local-fleet-fdbf10a1c9f8f98cbfcc0de9",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-698dc9d9421c5f2ddede8b9c",
+        "EquippedSlot": "6",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "Project941Bis",
+      "ItemInstanceId": "local-fleet-70054750ff405a4f58162f28",
+      "ItemClass": "Ship",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0"
+      }
+    },
+    {
+      "ItemId": "Kashtan",
+      "ItemInstanceId": "local-fleet-e0d55e05d2720e99efe5ab0b",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-70054750ff405a4f58162f28",
+        "EquippedSlot": "4",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "Gibka",
+      "ItemInstanceId": "local-fleet-1863d355df47ee0c32c69630",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-70054750ff405a4f58162f28",
+        "EquippedSlot": "5",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "Onix",
+      "ItemInstanceId": "local-fleet-ca057b53589e48ef467abdcf",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-70054750ff405a4f58162f28",
+        "EquippedSlot": "0",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "Shkval",
+      "ItemInstanceId": "local-fleet-c77c3f517b271dd32d7a5fc1",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-70054750ff405a4f58162f28",
+        "EquippedSlot": "1",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "SU34",
+      "ItemInstanceId": "local-fleet-343cbca288058ba5f9e45c27",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-70054750ff405a4f58162f28",
+        "EquippedSlot": "2",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "Kashtan",
+      "ItemInstanceId": "local-fleet-488b3aad7a285aeabe76e41c",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-70054750ff405a4f58162f28",
+        "EquippedSlot": "3",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "PyotrVelikiy",
+      "ItemInstanceId": "local-fleet-dc3e888b7b43a8bec28a251c",
+      "ItemClass": "Ship",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0"
+      }
+    },
+    {
+      "ItemId": "P700Granit",
+      "ItemInstanceId": "local-fleet-33f21d4e4fa6b5ab01823736",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-dc3e888b7b43a8bec28a251c",
+        "EquippedSlot": "0",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "AK130",
+      "ItemInstanceId": "local-fleet-f729f56814744eeac4d876f8",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-dc3e888b7b43a8bec28a251c",
+        "EquippedSlot": "1",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "TA5356",
+      "ItemInstanceId": "local-fleet-bf7ba78396431239ec1b79a3",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-dc3e888b7b43a8bec28a251c",
+        "EquippedSlot": "2",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "RBU12000",
+      "ItemInstanceId": "local-fleet-1b9aaa8271ba760be16c851f",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-dc3e888b7b43a8bec28a251c",
+        "EquippedSlot": "3",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "KashtanM",
+      "ItemInstanceId": "local-fleet-d59b1d87fcc615ce936e5171",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-dc3e888b7b43a8bec28a251c",
+        "EquippedSlot": "4",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "KashtanM",
+      "ItemInstanceId": "local-fleet-d20ef76eb318675642e22011",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-dc3e888b7b43a8bec28a251c",
+        "EquippedSlot": "5",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "KA58",
+      "ItemInstanceId": "local-fleet-fd34b3e1bf65f29f13e38b7c",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-dc3e888b7b43a8bec28a251c",
+        "EquippedSlot": "6",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "QueenElizabeth",
+      "ItemInstanceId": "local-fleet-861eb300138c45eea79f84a2",
+      "ItemClass": "Ship",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0"
+      }
+    },
+    {
+      "ItemId": "Harrier",
+      "ItemInstanceId": "local-fleet-7cfeb87c5fb2b486419aaadd",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-861eb300138c45eea79f84a2",
+        "EquippedSlot": "0",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "MQ9",
+      "ItemInstanceId": "local-fleet-b0e8376d57c08a3b7a93c6d2",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-861eb300138c45eea79f84a2",
+        "EquippedSlot": "1",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "AH64",
+      "ItemInstanceId": "local-fleet-258869e37b45de173703da15",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-861eb300138c45eea79f84a2",
+        "EquippedSlot": "2",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "OerlikonKCB",
+      "ItemInstanceId": "local-fleet-dd16f5f7fdcd7f976b38aeaf",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-861eb300138c45eea79f84a2",
+        "EquippedSlot": "3",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "MK19",
+      "ItemInstanceId": "local-fleet-b63f3647dbd7515ad1367db7",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-861eb300138c45eea79f84a2",
+        "EquippedSlot": "4",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "Phalax",
+      "ItemInstanceId": "local-fleet-2f21f61bffd4fdbbb3d28779",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-861eb300138c45eea79f84a2",
+        "EquippedSlot": "5",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "RIM116",
+      "ItemInstanceId": "local-fleet-f8cd46a76872975792b58fb6",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-861eb300138c45eea79f84a2",
+        "EquippedSlot": "6",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "Seawolf",
+      "ItemInstanceId": "local-fleet-d213665ccf62e725a2b96cb6",
+      "ItemClass": "Ship",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0"
+      }
+    },
+    {
+      "ItemId": "Tomahawk",
+      "ItemInstanceId": "local-fleet-dac9f15705d66e092149c063",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-d213665ccf62e725a2b96cb6",
+        "EquippedSlot": "0",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "HUWS",
+      "ItemInstanceId": "local-fleet-0251756cd9b461b0c3a71981",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-d213665ccf62e725a2b96cb6",
+        "EquippedSlot": "1",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "Mark50",
+      "ItemInstanceId": "local-fleet-b0a86a2f43a39e8d787a17a0",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-d213665ccf62e725a2b96cb6",
+        "EquippedSlot": "2",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "Shandong",
+      "ItemInstanceId": "local-fleet-31c3e66bb2ca51e20768cd54",
+      "ItemClass": "Ship",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0"
+      }
+    },
+    {
+      "ItemId": "RBU6000",
+      "ItemInstanceId": "local-fleet-c24c6d6fcabcb9bb9f9538fa",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-31c3e66bb2ca51e20768cd54",
+        "EquippedSlot": "0",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "J15",
+      "ItemInstanceId": "local-fleet-3a0c91d886de0ab83014153d",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-31c3e66bb2ca51e20768cd54",
+        "EquippedSlot": "1",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "J10",
+      "ItemInstanceId": "local-fleet-985c9fc0b3d6cd9b5162ac44",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-31c3e66bb2ca51e20768cd54",
+        "EquippedSlot": "2",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "Z10",
+      "ItemInstanceId": "local-fleet-1a9d87139542a5203a7d79d9",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-31c3e66bb2ca51e20768cd54",
+        "EquippedSlot": "3",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "Type730",
+      "ItemInstanceId": "local-fleet-2ae9e9bd3210ffa7c8a20d52",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-31c3e66bb2ca51e20768cd54",
+        "EquippedSlot": "4",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "HQ7",
+      "ItemInstanceId": "local-fleet-4d3094eb8fb4d8c26fed5ba1",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-31c3e66bb2ca51e20768cd54",
+        "EquippedSlot": "5",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "Sovetsk",
+      "ItemInstanceId": "local-fleet-5b509b202ee067f20e0a213e",
+      "ItemClass": "Ship",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0"
+      }
+    },
+    {
+      "ItemId": "Kalibr",
+      "ItemInstanceId": "local-fleet-b7d00b8e220cf8af13463f12",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-5b509b202ee067f20e0a213e",
+        "EquippedSlot": "0",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "AK176MA",
+      "ItemInstanceId": "local-fleet-505e5e30ac72d6e4984e0d90",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-5b509b202ee067f20e0a213e",
+        "EquippedSlot": "1",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "AK630",
+      "ItemInstanceId": "local-fleet-6fef5a72106744967942b27a",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-5b509b202ee067f20e0a213e",
+        "EquippedSlot": "2",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "Type052D",
+      "ItemInstanceId": "local-fleet-303b650e83e56981dc4bf5d1",
+      "ItemClass": "Ship",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0"
+      }
+    },
+    {
+      "ItemId": "CJ20",
+      "ItemInstanceId": "local-fleet-75c6838ff42e17b95d2a8d29",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-303b650e83e56981dc4bf5d1",
+        "EquippedSlot": "0",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "Mark50",
+      "ItemInstanceId": "local-fleet-468c2514fc79cf202288521b",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-303b650e83e56981dc4bf5d1",
+        "EquippedSlot": "1",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "Type210",
+      "ItemInstanceId": "local-fleet-56b577168971435529f70098",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-303b650e83e56981dc4bf5d1",
+        "EquippedSlot": "2",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "RBU6000",
+      "ItemInstanceId": "local-fleet-10bcce92e09bf1939c007b15",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-303b650e83e56981dc4bf5d1",
+        "EquippedSlot": "3",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "Type730",
+      "ItemInstanceId": "local-fleet-6b9c542a07622f87bed1fda0",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-303b650e83e56981dc4bf5d1",
+        "EquippedSlot": "4",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "HHQ10",
+      "ItemInstanceId": "local-fleet-c9340a42bcf46f4a533613cc",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-303b650e83e56981dc4bf5d1",
+        "EquippedSlot": "5",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "Z10",
+      "ItemInstanceId": "local-fleet-87abf08e7e4d9383b37dea30",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-303b650e83e56981dc4bf5d1",
+        "EquippedSlot": "6",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "Type053H2G",
+      "ItemInstanceId": "local-fleet-9cfebe1642bf77e602a2f44e",
+      "ItemClass": "Ship",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0"
+      }
+    },
+    {
+      "ItemId": "CJ20",
+      "ItemInstanceId": "local-fleet-73d90ea22ae2ce3c96c319a0",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-9cfebe1642bf77e602a2f44e",
+        "EquippedSlot": "0",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "Type210",
+      "ItemInstanceId": "local-fleet-4522d408b11588b5ccdb4581",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-9cfebe1642bf77e602a2f44e",
+        "EquippedSlot": "1",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "HQ7",
+      "ItemInstanceId": "local-fleet-8b5a9dc6488f35ce3fc89db7",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-9cfebe1642bf77e602a2f44e",
+        "EquippedSlot": "2",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "Type730",
+      "ItemInstanceId": "local-fleet-a8de7f473bd3831aee64951c",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-9cfebe1642bf77e602a2f44e",
+        "EquippedSlot": "3",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "Z10",
+      "ItemInstanceId": "local-fleet-9e4501248e416050dec2dc7e",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-9cfebe1642bf77e602a2f44e",
+        "EquippedSlot": "4",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "Type054",
+      "ItemInstanceId": "local-fleet-d2a2307b715a7293cb017df6",
+      "ItemClass": "Ship",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0"
+      }
+    },
+    {
+      "ItemId": "CJ20",
+      "ItemInstanceId": "local-fleet-6f39ef6e071e6180013f1fc7",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-d2a2307b715a7293cb017df6",
+        "EquippedSlot": "0",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "Type210",
+      "ItemInstanceId": "local-fleet-4eaa165003ea69fa75c531f2",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-d2a2307b715a7293cb017df6",
+        "EquippedSlot": "1",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "RBU6000",
+      "ItemInstanceId": "local-fleet-3d4a8a1632266a109aeceb57",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-d2a2307b715a7293cb017df6",
+        "EquippedSlot": "2",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "Type730",
+      "ItemInstanceId": "local-fleet-fa9fd19e1704b04564121868",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-d2a2307b715a7293cb017df6",
+        "EquippedSlot": "3",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "Z10",
+      "ItemInstanceId": "local-fleet-69a2dc4716d8ddbeefa0b5e3",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-d2a2307b715a7293cb017df6",
+        "EquippedSlot": "4",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "Type055",
+      "ItemInstanceId": "local-fleet-777f164f959ea830ebc6fb1b",
+      "ItemClass": "Ship",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0"
+      }
+    },
+    {
+      "ItemId": "CJ10",
+      "ItemInstanceId": "local-fleet-7391a012d72a37aa19f75890",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-777f164f959ea830ebc6fb1b",
+        "EquippedSlot": "0",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "CJ10",
+      "ItemInstanceId": "local-fleet-5f38058f6012715cc2155aad",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-777f164f959ea830ebc6fb1b",
+        "EquippedSlot": "1",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "HPJ38",
+      "ItemInstanceId": "local-fleet-78fd3b6ec5c5ef4c6de5831b",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-777f164f959ea830ebc6fb1b",
+        "EquippedSlot": "2",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "RBU12000",
+      "ItemInstanceId": "local-fleet-f6c294430680a63fde53ab47",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-777f164f959ea830ebc6fb1b",
+        "EquippedSlot": "3",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "Type1130",
+      "ItemInstanceId": "local-fleet-8d6eca6b25e9afcc8a9622ff",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-777f164f959ea830ebc6fb1b",
+        "EquippedSlot": "4",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "HHQ10",
+      "ItemInstanceId": "local-fleet-c21176a9f407bac733b4c4b7",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-777f164f959ea830ebc6fb1b",
+        "EquippedSlot": "5",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "Z19",
+      "ItemInstanceId": "local-fleet-6493a5c693a10e8b873f585d",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-777f164f959ea830ebc6fb1b",
+        "EquippedSlot": "6",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "Type056",
+      "ItemInstanceId": "local-fleet-1ed0aed71214beeb27085a9f",
+      "ItemClass": "Ship",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0"
+      }
+    },
+    {
+      "ItemId": "CJ10",
+      "ItemInstanceId": "local-fleet-c66475b6e0e48267f5880e92",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-1ed0aed71214beeb27085a9f",
+        "EquippedSlot": "0",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "HPJ26",
+      "ItemInstanceId": "local-fleet-9c8d16354e52cf2a6a769d1d",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-1ed0aed71214beeb27085a9f",
+        "EquippedSlot": "1",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "AK630",
+      "ItemInstanceId": "local-fleet-0b2e38d15f1d2390af40f70e",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-1ed0aed71214beeb27085a9f",
+        "EquippedSlot": "2",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "Harbin",
+      "ItemInstanceId": "local-fleet-7a8d622e8d6d99c3613239e8",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-1ed0aed71214beeb27085a9f",
+        "EquippedSlot": "3",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "Type094",
+      "ItemInstanceId": "local-fleet-49a54bc01caaf7055e9a2365",
+      "ItemClass": "Ship",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0"
+      }
+    },
+    {
+      "ItemId": "YJ18",
+      "ItemInstanceId": "local-fleet-3e00147259fb4104a4003aa7",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-49a54bc01caaf7055e9a2365",
+        "EquippedSlot": "0",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "YJ18",
+      "ItemInstanceId": "local-fleet-76ce7b36663bdded4a0892c9",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-49a54bc01caaf7055e9a2365",
+        "EquippedSlot": "1",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "YJ18",
+      "ItemInstanceId": "local-fleet-34b15c9aa8a1bae444b2a9e5",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-49a54bc01caaf7055e9a2365",
+        "EquippedSlot": "2",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "Shkval",
+      "ItemInstanceId": "local-fleet-1c6b1d9f2f50c44e944d47de",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-49a54bc01caaf7055e9a2365",
+        "EquippedSlot": "3",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "TA5356",
+      "ItemInstanceId": "local-fleet-cba1e5b9dc6b02828902ef80",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-49a54bc01caaf7055e9a2365",
+        "EquippedSlot": "4",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "Type636",
+      "ItemInstanceId": "local-fleet-6d6fe517b0a4be8f1b828610",
+      "ItemClass": "Ship",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0"
+      }
+    },
+    {
+      "ItemId": "CJ20",
+      "ItemInstanceId": "local-fleet-6c62affd34596bf8db8b3e3c",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-6d6fe517b0a4be8f1b828610",
+        "EquippedSlot": "0",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "Shkval",
+      "ItemInstanceId": "local-fleet-b3f629b23aeca77827784a6f",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-6d6fe517b0a4be8f1b828610",
+        "EquippedSlot": "1",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "Ulyanovsk",
+      "ItemInstanceId": "local-fleet-ecfbcb93a9fd720969efccd6",
+      "ItemClass": "Ship",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0"
+      }
+    },
+    {
+      "ItemId": "X35",
+      "ItemInstanceId": "local-fleet-7f874e0a5c618a8bedeca669",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-ecfbcb93a9fd720969efccd6",
+        "EquippedSlot": "0",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "RBU12000",
+      "ItemInstanceId": "local-fleet-270f5545409c20f7fba97637",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-ecfbcb93a9fd720969efccd6",
+        "EquippedSlot": "1",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "SU57B",
+      "ItemInstanceId": "local-fleet-45422386af8f0b7a412f1667",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-ecfbcb93a9fd720969efccd6",
+        "EquippedSlot": "2",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "C70",
+      "ItemInstanceId": "local-fleet-b564ea81babd810ff57c5381",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-ecfbcb93a9fd720969efccd6",
+        "EquippedSlot": "3",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "KA58",
+      "ItemInstanceId": "local-fleet-ea492be1a5f757f231317712",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-ecfbcb93a9fd720969efccd6",
+        "EquippedSlot": "4",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "KashtanM",
+      "ItemInstanceId": "local-fleet-b2bedd31329e16e08e7ec26b",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-ecfbcb93a9fd720969efccd6",
+        "EquippedSlot": "5",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "Varyag",
+      "ItemInstanceId": "local-fleet-627213d230e9545af15d463b",
+      "ItemClass": "Ship",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0"
+      }
+    },
+    {
+      "ItemId": "X35",
+      "ItemInstanceId": "local-fleet-e4e31c5c45f7ebd943c58333",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-627213d230e9545af15d463b",
+        "EquippedSlot": "0",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "AK130",
+      "ItemInstanceId": "local-fleet-e6058edbff8aff23b34e33f8",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-627213d230e9545af15d463b",
+        "EquippedSlot": "1",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "RBU6000",
+      "ItemInstanceId": "local-fleet-903832a48492849ca489cc73",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-627213d230e9545af15d463b",
+        "EquippedSlot": "2",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "KashtanM",
+      "ItemInstanceId": "local-fleet-6468313395a6afab4deaeb7f",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-627213d230e9545af15d463b",
+        "EquippedSlot": "3",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "Kashtan",
+      "ItemInstanceId": "local-fleet-911db4e200824a574ac2011b",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-627213d230e9545af15d463b",
+        "EquippedSlot": "4",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "Gibka",
+      "ItemInstanceId": "local-fleet-608e9c5cfb53f21831493613",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-627213d230e9545af15d463b",
+        "EquippedSlot": "5",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "KA58",
+      "ItemInstanceId": "local-fleet-53db8aa81abe5933839d9230",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-627213d230e9545af15d463b",
+        "EquippedSlot": "6",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "VellaGulf",
+      "ItemInstanceId": "local-fleet-90406f647e6e7dded8c0523c",
+      "ItemClass": "Ship",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0"
+      }
+    },
+    {
+      "ItemId": "EMPMissile",
+      "ItemInstanceId": "local-fleet-b2b00f2313d402b1f0517880",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-90406f647e6e7dded8c0523c",
+        "EquippedSlot": "0",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "EMPMissile",
+      "ItemInstanceId": "local-fleet-db5b32b1db77584655a63770",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-90406f647e6e7dded8c0523c",
+        "EquippedSlot": "1",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "RUR5BSROC",
+      "ItemInstanceId": "local-fleet-0e001e38328a78d3dee7a413",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-90406f647e6e7dded8c0523c",
+        "EquippedSlot": "2",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "Mark45Mod4",
+      "ItemInstanceId": "local-fleet-a31a1af2003b228c96dcd4c5",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-90406f647e6e7dded8c0523c",
+        "EquippedSlot": "3",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "OerlikonMillenium",
+      "ItemInstanceId": "local-fleet-a347c335e868f10e1efa1f16",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-90406f647e6e7dded8c0523c",
+        "EquippedSlot": "4",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "RIM7",
+      "ItemInstanceId": "local-fleet-10b2e143911d602c6c46429e",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-90406f647e6e7dded8c0523c",
+        "EquippedSlot": "5",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "SeaRAM",
+      "ItemInstanceId": "local-fleet-0b6597828fc0ba53893333c3",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-90406f647e6e7dded8c0523c",
+        "EquippedSlot": "6",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "RAH66",
+      "ItemInstanceId": "local-fleet-0b5347b7392c24d84db34627",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-90406f647e6e7dded8c0523c",
+        "EquippedSlot": "7",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "Yamato",
+      "ItemInstanceId": "local-fleet-2b1bbc3bbcdbf4c51a3fd816",
+      "ItemClass": "Ship",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0"
+      }
+    },
+    {
+      "ItemId": "Yamato460mm",
+      "ItemInstanceId": "local-fleet-9d859fc090902208568ba714",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-2b1bbc3bbcdbf4c51a3fd816",
+        "EquippedSlot": "0",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "Yamato155mm",
+      "ItemInstanceId": "local-fleet-950b65c82f18caa60e9b20fb",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-2b1bbc3bbcdbf4c51a3fd816",
+        "EquippedSlot": "1",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "Yamato52mm",
+      "ItemInstanceId": "local-fleet-e8194d93fede3fc79c67a75b",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-2b1bbc3bbcdbf4c51a3fd816",
+        "EquippedSlot": "2",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "YamatoAircraft",
+      "ItemInstanceId": "local-fleet-1f8f9232cd7e52803688389f",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-2b1bbc3bbcdbf4c51a3fd816",
+        "EquippedSlot": "3",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "Yamato127mm",
+      "ItemInstanceId": "local-fleet-883c333a2bdeaad065fa1c1e",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-2b1bbc3bbcdbf4c51a3fd816",
+        "EquippedSlot": "4",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "Yamato13mm",
+      "ItemInstanceId": "local-fleet-66d14b2e04701368ac54c38c",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-2b1bbc3bbcdbf4c51a3fd816",
+        "EquippedSlot": "5",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "YamatoAA27mm",
+      "ItemInstanceId": "local-fleet-48f4762f80e8e97af209c1fd",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-2b1bbc3bbcdbf4c51a3fd816",
+        "EquippedSlot": "6",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "YaroslavMudryi",
+      "ItemInstanceId": "local-fleet-4b9e30dfb46411c5e1299fb1",
+      "ItemClass": "Ship",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0"
+      }
+    },
+    {
+      "ItemId": "Onix",
+      "ItemInstanceId": "local-fleet-5f405193f36b95da1eab503e",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-4b9e30dfb46411c5e1299fb1",
+        "EquippedSlot": "0",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "AK100",
+      "ItemInstanceId": "local-fleet-f4b5a152013cf3cd05eddd59",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-4b9e30dfb46411c5e1299fb1",
+        "EquippedSlot": "1",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "RBU6000",
+      "ItemInstanceId": "local-fleet-938b34d154203b2a840c0af6",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-4b9e30dfb46411c5e1299fb1",
+        "EquippedSlot": "2",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "TA5356",
+      "ItemInstanceId": "local-fleet-3bc24c138f9c33a8beff4aa7",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-4b9e30dfb46411c5e1299fb1",
+        "EquippedSlot": "3",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "DP65",
+      "ItemInstanceId": "local-fleet-50128c0a4fd725a7a48a9c09",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-4b9e30dfb46411c5e1299fb1",
+        "EquippedSlot": "4",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "Kashtan",
+      "ItemInstanceId": "local-fleet-ea10ba0252e9ea9565ee4dde",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-4b9e30dfb46411c5e1299fb1",
+        "EquippedSlot": "5",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "KA52",
+      "ItemInstanceId": "local-fleet-c9ede18f843fea46f8a219da",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-4b9e30dfb46411c5e1299fb1",
+        "EquippedSlot": "6",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "YuriyDolgorukiy",
+      "ItemInstanceId": "local-fleet-b3f5aa78cb31dadb2ef30553",
+      "ItemClass": "Ship",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0"
+      }
+    },
+    {
+      "ItemId": "X35",
+      "ItemInstanceId": "local-fleet-9eacb28b5d4b42c3acbcd1ef",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-b3f5aa78cb31dadb2ef30553",
+        "EquippedSlot": "0",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "P700Granit",
+      "ItemInstanceId": "local-fleet-aace2ac226336e1304c8216d",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-b3f5aa78cb31dadb2ef30553",
+        "EquippedSlot": "1",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "Shkval",
+      "ItemInstanceId": "local-fleet-b38a7163c4022d74b3986114",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-b3f5aa78cb31dadb2ef30553",
+        "EquippedSlot": "2",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "TA5356",
+      "ItemInstanceId": "local-fleet-5ee33ba0077bd6764783ca62",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-b3f5aa78cb31dadb2ef30553",
+        "EquippedSlot": "3",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "Zumwalt",
+      "ItemInstanceId": "local-fleet-6eacb337daa7afb16e109862",
+      "ItemClass": "Ship",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0"
+      }
+    },
+    {
+      "ItemId": "RUM139",
+      "ItemInstanceId": "local-fleet-fa83bb40b0be05785a5b0ade",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-6eacb337daa7afb16e109862",
+        "EquippedSlot": "0",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "Railgun",
+      "ItemInstanceId": "local-fleet-a743ed292a67f7a987e9aad7",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-6eacb337daa7afb16e109862",
+        "EquippedSlot": "1",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "MK46",
+      "ItemInstanceId": "local-fleet-fa81b74a4dd4f29eb6c03ff2",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-6eacb337daa7afb16e109862",
+        "EquippedSlot": "2",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "ANSEQ3",
+      "ItemInstanceId": "local-fleet-212f39887a75c0d97fdb76d1",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-6eacb337daa7afb16e109862",
+        "EquippedSlot": "3",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "RAH66",
+      "ItemInstanceId": "local-fleet-5a4f6723658dd65e9c2c76f8",
+      "ItemClass": "Item",
+      "CatalogVersion": "Development",
+      "CustomData": {
+        "Level": "0",
+        "EquippedInstanceId": "local-fleet-6eacb337daa7afb16e109862",
+        "EquippedSlot": "4",
+        "Upgrade_Damage": "10",
+        "Upgrade_Range": "10",
+        "Upgrade_ReloadTime": "10"
+      }
+    },
+    {
+      "ItemId": "RepairKit",
+      "ItemInstanceId": "local-cons-repairkit",
+      "ItemClass": "Consumable",
+      "CatalogVersion": "Development",
+      "RemainingUses": 999,
+      "CustomData": {
+        "Level": "0"
+      }
+    },
+    {
+      "ItemId": "MissileDecoy",
+      "ItemInstanceId": "local-cons-missiledecoy",
+      "ItemClass": "Consumable",
+      "CatalogVersion": "Development",
+      "RemainingUses": 999,
+      "CustomData": {
+        "Level": "0"
+      }
+    }
+  ],
+  "currency": {
+    "SF": 999999999,
+    "HD": 999999999,
+    "RS": 999999999,
+    "DT": 999999999,
+    "PL": 999999999,
+    "UP": 999999999
+  },
+  "data": {
+    "CurrentShip": {
+      "Value": "local-ship-arleigh",
+      "Permission": "Private",
+      "LastUpdated": "2026-11-27T00:00:00Z"
+    },
+    "Experiences": {
+      "Value": "0",
+      "Permission": "Private",
+      "LastUpdated": "2026-11-27T00:00:00Z"
+    },
+    "HeroStatus": {
+      "Value": "2",
+      "Permission": "Private",
+      "LastUpdated": "2026-11-27T00:00:00Z"
+    },
+    "SessionCounter": {
+      "Value": "1",
+      "Permission": "Private",
+      "LastUpdated": "2026-11-27T00:00:00Z"
+    },
+    "EnableAds": {
+      "Value": "false",
+      "Permission": "Private",
+      "LastUpdated": "2026-11-27T00:00:00Z"
+    },
+    "OfferTimestamp": {
+      "Value": "0",
+      "Permission": "Private",
+      "LastUpdated": "2026-11-27T00:00:00Z"
+    }
+  }
+}

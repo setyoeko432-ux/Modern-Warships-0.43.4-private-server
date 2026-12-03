@@ -1,0 +1,18 @@
+# Large binaries & extracted APK/OBB artifacts
+*.apk
+*.zip
+*.idsig
+*.obb
+*.dex
+*.so
+*.dat
+*.cs
+*.class
+
+extracted/
+obb_extracted/
+build_classes/
+build_dex/
+__pycache__/
+*.pyc
+AndroidManifest.xml.txt
